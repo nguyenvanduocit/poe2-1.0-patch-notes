@@ -1,593 +1,574 @@
-## 11. Support Gem Changes
+## 10. Thay đổi Support Gem
 
-### General changes
-Support Gems with triggered effects that previously dealt exclusively Attack or Spell Damage can now support both Attacks and Spells. Their triggered effects deal damage corresponding to the supported Skill type.
+### Thay đổi chung
+Các Support Gem có hiệu ứng trigger mà trước đây chỉ gây Attack Damage hoặc chỉ gây Spell Damage giờ support được cả Attack lẫn Spell. Hiệu ứng trigger sẽ gây damage theo loại của skill được support.
 
-Affected Support Gems include: Rapid Bloom I and II, Elemental Catalyst, Electromagnetic Field, Fan the Flames I and II, Mana Flare, Living Lightning I and II, Static Pulse.
+Gồm: Accelerated Growth I và II, Catalysing Elements, Electromagnetism, Fan The Flames I và II, Mana Flare, Living Lightning I và II, Static Shocks.
 
-Support Gems no longer automatically assume that Attacks can hit enemies. Attacks that cannot hit enemies, including throwing Traps and certain Shadow skills, can no longer be supported by many incompatible Support Gems. Where applicable, these Support Gems can still support Skills socketed inside those Skills or triggered by Traps. This addresses situations where a Support Gem could be socketed without providing any actual benefit.
+Support Gem không còn mặc định coi Attack nào cũng Hit được quái. Các Attack không Hit được quái (hiện gồm Hollow Form và ném Trap) sẽ không nhận được nhiều Support Gem nữa. Khi phù hợp, các gem này vẫn support được skill gắn trong Hollow Form hoặc skill do Trap kích hoạt. Mục đích là tránh chuyện gắn được Support Gem mà thực tế không gây thêm damage gì, ví dụ trước đây gắn được Merciless Criticals vào Hollow Form nhưng không có tác dụng. Mô tả của nhiều Support Gem cho Attack được cập nhật theo.
 
-### Removed or discontinued Support Gems
-The following Support Gems are no longer obtainable.
+### Support Gem bị xoá
+Các Support Gem sau không còn kiếm được nữa: Admixture, Armour Break I–III, Bleed I–IV, Blindside, Bounty II, Forked Fissures, Brutus' Brain, Catha's Brilliance, Catharsis, Cold Penetration, Commiserate, Excise, Fire Penetration, Incision, Pitiless Critical I–II, Lightning Penetration, Overreach, Persistent Ground III, Pin II–III, Pinpoint Critical, Poison I–III, Practical Magic II, Projectile Acceleration III, Rapid Attacks III, Remnant Potency III, Rending Apex, Upwelling I–II, Urgent Totems III, Volatility.
 
-| | |
-| --- | --- |
-| Concoction | Armour Break I–III |
-| Bleeding I–IV | Blind Spot |
-| Bounty II | Branching Fissures |
-| Brutus' Brain | Kasha's Radiance |
-| Discharge | Cold Penetration |
-| Considered Casting\* | Expunge |
-| Fire Penetration | Incision |
-| Merciless Critical I–II | Lightning Penetration |
-| Overextension | Persistent Ground III |
-| Pin II–III | Precise Critical |
-| Poison I–III | Practical Magic II |
-| Projectile Acceleration III | Rapid Attacks III |
-| Remnant Potency III | Rending Apex |
-| Updraft I–II | Urgent Totems III |
-| Volatility | |
+- Gem Armour Break I–III đang có sẽ hoạt động giống Break Endurance và chuyển sang cùng lineage với nó.
+- Gem Fire, Cold và Lightning Penetration đang có sẽ chuyển thành Support Gem mới **Elemental Penetration**.
+- Gem Catharsis và Volatility đang có sẽ bị xoá khi đăng nhập.
 
-*Some names in this table are provisional translations.*
+### Thay đổi từng Support Gem
 
-- Existing Armour Break I–III Gems now provide the same effect as Break Endurance and belong to its Support Gem family.
-- Existing Fire, Cold and Lightning Penetration Gems are converted into **Elemental Penetration**.
-- Existing Discharge and Volatility Gems are removed upon login.
+#### Accelerated Growth I
+Physical Damage của vụ nổ được trigger:
+- Level 1: 4–6 → 3–5.
+- Level 20: 111–167 → 150–225.
 
-### Individual Support Gem changes
-
-#### Rapid Bloom I
-Triggered Explosion Physical Damage:
-- Level 1 changed from 4–6 to 3–5.
-- Level 20 increased from 111–167 to 150–225.
-
-#### Rapid Bloom II → Malignant Growth
-- Explosions no longer Blind.
-- Radius 1.8 → 2.5 metres.
-- Explosion delay 1.2 → 3 seconds.
-- Level 1 Physical Damage 4–6 → 5–7.
-- Level 20 Physical Damage 111–167 → 225–338.
+#### Accelerated Growth II → Malignant Growth
+- Vụ nổ không còn gây Blind.
+- Radius 1.8 → 2.5 m.
+- Delay trước khi nổ 1.2 → 3 giây.
+- Physical Damage level 1: 4–6 → 5–7.
+- Physical Damage level 20: 111–167 → 225–338.
 
 #### Acrimony
 - Cost Multiplier 100% → 120%.
-- Enemies affected by supported non-Ailment Damage over Time have 100% reduced Life Regeneration Rate, previously 50%.
-- Supported Skills deal 20% more non-Ailment Damage over Time.
+- Quái dính non-Ailment Damage over Time từ skill được support có 100% reduced Life Regeneration Rate, trước là 50%.
+- Skill được support gây thêm 20% more non-Ailment Damage over Time.
 
-#### Armour Breaker I and II
-- Now support Skills that can Hit.
+#### Armour Demolisher I và II
+- Giờ support được mọi skill có thể Hit.
 
 #### Armour Explosion
-- Damage now scales with the main Gem Level.
-- Deals 75–365% Attack Damage at levels 1–20, previously 30% of default Attack Damage.
-- Radius 1.4 → 1.6 metres.
+- Damage giờ scale theo level gem chính.
+- Gây 75–365% Attack Damage (level 1–20), trước là 30% Attack Damage mặc định.
+- Radius 1.4 → 1.6 m.
 
 #### Atziri's Allure
-- Removed 20% less Curse Effect.
+- Bỏ 20% less Curse Effect.
 
 #### Behead I
-- Killing Rare Monsters with supported Strikes grants one of their modifiers for 30 seconds, previously 20.
+- Giết quái Rare bằng Strike được support sẽ nhận một mod của nó trong 30 giây, trước là 20 giây.
 
-#### Batyrr's Revenge
-- Now supports both manually used and triggered Skills.
+#### Bhatair's Vengeance
+- Giờ support cả skill tự dùng lẫn skill được trigger.
 
-#### Biting Frost I and II
-- Removed the 20% more Damage against Frozen Unique enemies from both Support Gems.
+#### Biting Frost I và II
+- Cả hai bỏ 20% more Damage lên quái Unique đang bị Freeze.
 
 #### Blind I → Ambush
-- Now Blinds enemies on Full Life when hit.
-- Previously could Blind any enemy.
+- Giờ chỉ gây Blind khi đánh trúng quái còn Full Life.
+- Trước đây Blind được mọi quái.
 
-#### Blind II → Blind Effect
-- No longer applies Blind on Hit.
-- Blind Effect increased from 20% to 40%.
+#### Blind II → Blind Efficacy
+- Không còn gây Blind khi Hit.
+- Blind Effect tăng từ 20% lên 40%.
 
 #### Bounty
-Reworked.
-- Killing an enemy grants 5 Life Flask, Mana Flask and Charm Charges.
-- Four seconds later, grants an additional 10 Charges to each.
+Làm lại.
+- Giết quái cho 5 Charge vào Life Flask, Mana Flask và Charm.
+- 4 giây sau cho thêm 10 Charge cho mỗi loại.
 
-#### Bramble Ground
-- Triggered Attack Damage now scales with the supported Skill Level.
-- Deals 50–109% Weapon Damage at level 20, previously fixed at 35% of default Attack Damage.
+#### Brambleslam
+- Attack Damage được trigger giờ scale theo level skill được support.
+- Gây 50–109% Weapon Damage ở level 20, trước cố định 35% Attack Damage mặc định.
 
 #### Break Endurance
-Re-enabled. When supported Skills Fully Break Armour, gain +10% Overflowing Chance to gain an Endurance Charge per Power of the enemy.
+Được mở lại. Khi skill được support Fully Break Armour quái, bạn có 10% chance nhận Endurance Charge cho mỗi điểm Energy của quái (bản dịch ghi Energy, nhiều khả năng là Power). Chance này có thể vượt 100% (Surpass).
 
-#### Breaking Posture
-- Available again.
+#### Break Posture
+- Kiếm được trở lại.
 
 #### Brittle Armour
-- Fully Broken Armour inflicted by supported Skills also increases Cold Damage taken from Hits.
+- Fully Broken Armour do skill được support gây ra còn khiến quái nhận thêm Cold Damage từ Hit.
 
-#### Brutality I and II
+#### Brutality I và II
 
-| Support | Previous | New |
+| Support | Cũ | Mới |
 | --- | --- | --- |
 | Brutality I | 25% more Physical Damage | Gain 25% as Extra Physical Damage |
 | Brutality II | 30% more Physical Damage | Gain 30% as Extra Physical Damage |
 
-Both now deal 50% less Elemental Damage. Previously, both prevented dealing Elemental and Chaos Damage.
+Cả hai giờ gây ít hơn 50% Elemental Damage (50% less). Trước đây cả hai chặn hẳn Elemental và Chaos Damage.
 
 #### Brutality III → Brute Force
-- Removed the 20% chance to ignore enemy Physical Damage Reduction on Hit.
+- Bỏ 20% chance bỏ qua Physical Damage Reduction của quái khi Hit.
 
 #### Caltrops
-- Triggered Attack Damage now scales with the supported Skill Level.
-- Deals 75–234% Weapon Damage at level 20, previously 75% of default Attack Damage.
+- Attack Damage được trigger giờ scale theo level skill được support.
+- Gây 75–234% Weapon Damage ở level 20, trước là 75% Attack Damage mặc định.
 
 #### Combo Finisher
 
-| Property | Previous | New |
+| Chỉ số | Cũ | Mới |
 | --- | --- | --- |
-| Combo Finisher I timeout | 4s | 6s |
-| Combo Finisher I more Damage | 25% | 40% |
-| Combo Finisher I required Combo | 3 | 5 |
-| Combo Finisher II timeout | 6s | 8s |
-| Combo Finisher II more Damage | 40% | 50% |
+| Combo Finisher I: thời gian giữ combo | 4 giây | 6 giây |
+| Combo Finisher I: more Damage | 25% | 40% |
+| Combo Finisher I: số Combo cần | 3 | 5 |
+| Combo Finisher II: thời gian giữ combo | 6 giây | 8 giây |
+| Combo Finisher II: more Damage | 40% | 50% |
 
 #### Controlled Destruction
-- Supported Spells deal 30% more Hit Damage, previously 25%.
+- Spell được support gây 30% more Hit Damage, trước là 25%.
 
 #### Cooldown Recovery
-- Tier I increased from 25% to 30%.
-- Tier II increased from 30% to 40%.
+- Tier I: 25% → 30%.
+- Tier II: 30% → 40%.
 
 #### Corrosion
-- Armour Break equal to 30% of Poison Damage, previously 80%.
+- Armour Break bằng 30% Poison Damage, trước là 80%.
 
 #### Crater
-- Triggered Attack Damage now scales with supported Skill Level.
-- Deals 50–109% Weapon Damage at level 20, previously fixed at 35%.
-- Fissure Duration 6 → 10 seconds.
+- Attack Damage được trigger giờ scale theo level skill được support.
+- Gây 50–109% Weapon Damage ở level 20, trước cố định 35%.
+- Fissure Duration 6 → 10 giây.
 
 #### Crazed Minions
-- Recently revived Minions deal 40% more Damage, previously 30%.
+- Minion vừa hồi sinh gây 40% more Damage, trước là 30%.
 - Cost Multiplier 115% → 100%.
 
 #### Crescendo II
-- Non-final Strikes have 25% increased Attack Speed, previously 15% more Attack Speed.
+- Các Strike không phải đòn cuối có 25% increased Attack Speed, trước là 15% more.
 
 #### Crescendo III
-- Renamed Ancestral Crescendo.
+- Đổi tên thành Ancestral Crescendo.
 
-#### Culmination I and II
-- Now support Skills you use yourself.
+#### Culmination I và II
+- Giờ support skill bạn tự dùng.
 
 #### Deadly Resolve
-- Attack Damage at levels 1–20 increased from 90–367% to 90–438%.
+- Attack Damage (level 1–20) tăng từ 90–367% lên 90–438%.
 
 #### Decaying Hex
-- Unholy Decay now applies a non-damaging debuff that continuously inflicts Decay.
-- Previously dealt Chaos Damage over Time.
+- Unholy Decay giờ là debuff không gây damage, liên tục gây Decay lên quái.
+- Trước đây gây Chaos Damage over Time.
 
-#### Delayed Activation
-- Hazards without a Duration now receive a 2-second base Duration.
+#### Delayed Reaction
+- Hazard không có Duration giờ được base Duration 2 giây.
 
 #### Derangement
-- Removed additional Energy Shield Cost equal to Intelligence.
-- Removed 8% more non-Ailment Damage over Time per 100 Intelligence.
-- Supported Skills now additionally cost Energy Shield equal to 100% of their Mana Cost.
-- Supported Skills deal 30% more non-Ailment Damage over Time.
-- Can now support Channelling Skills.
+- Bỏ phần tốn thêm Energy Shield bằng Intelligence.
+- Bỏ 8% more non-Ailment Damage over Time mỗi 100 Intelligence.
+- Skill được support giờ tốn thêm Energy Shield bằng 100% Mana Cost.
+- Skill được support gây 30% more non-Ailment Damage over Time.
+- Giờ support được skill Channelling.
 
 #### Double Barrel I–III
-- Cost Multiplier reduced from 110% to 100% for all tiers.
-- Tier II no longer automatically reloads when Heavy Stunning enemies.
-- Tier II no longer grants 20% less Reload Speed.
+- Cost Multiplier giảm từ 110% xuống 100% ở mọi tier.
+- Tier II không còn tự reload khi Heavy Stun quái.
+- Tier II bỏ 20% less Reload Speed.
 
-#### Dreamer's Toll
-- Triggered Attack Damage now scales with supported Skill Level.
-- Deals 40–125% Weapon Damage at level 20, previously fixed at 40%.
+#### Dreamer's Knell
+- Attack Damage được trigger giờ scale theo level skill được support.
+- Gây 40–125% Weapon Damage ở level 20, trước cố định 40%.
 
-#### Electrocute
-- Removed the restriction preventing supported Skills from Shocking.
+#### Electrocution
+- Bỏ giới hạn không cho skill được support gây Shock.
 
-#### Bitter Cold
-- Cost Multiplier reduced from 120% to 100%.
+#### Embitter
+- Cost Multiplier giảm từ 120% xuống 100%.
 
 #### Empowered Spark I → Charged Spark
-- Generating a Power Charge with supported Skills causes your next three Spells to trigger Charged Spark.
-- Previously empowered three Attacks.
-- Can no longer consume Cold Infusions to infuse Charged Spark.
+- Skill được support tạo Power Charge thì 3 Spell tiếp theo sẽ trigger Charged Spark.
+- Trước đây Empower 3 Attack.
+- Không còn tiêu Cold Infusion để infuse Charged Spark.
 
 #### Empowered Spark II → Arctic Spark
-- Generating a Power Charge with supported Skills causes your next three Spells to trigger Arctic Spark.
+- Skill được support tạo Power Charge thì 3 Spell tiếp theo sẽ trigger Arctic Spark.
 
-#### Eroding Ground
-- Gains 10% more Radius per second, up to 50% more.
-- Previously gained 20% increased Area of Effect per second, up to 100%.
+#### Encroaching Ground
+- Mỗi giây được thêm 10% more Radius, tối đa 50% more.
+- Trước là 20% increased AoE mỗi giây, tối đa 100%.
 
 #### Enduring Impact
-- Tier I grants +10% Overflowing Chance to gain an Endurance Charge per enemy Power when Heavy Stunning.
-- Tier II grants +15%.
+- Tier I làm lại: skill được support Heavy Stun quái thì có +10% chance nhận Endurance Charge cho mỗi điểm Power của quái. Chance này có thể vượt 100%.
+- Tier II làm lại: tương tự với +15%.
 
 #### Eonyr's Thunder
-- Voltaic Burst no longer has a Cooldown.
-- No longer scales with main Gem Level.
-- Cannot contribute to Electrocution Buildup.
-- Deals Lightning Damage equal to 15% of Corpse Maximum Life, previously 5–14%.
-- Explosion Radius is now 2 metres, previously 1.5–2.1.
+- Voltaic Burst không còn Cooldown.
+- Không còn scale theo level gem chính.
+- Mô tả giờ ghi rõ không góp vào Electrocute buildup (trước không ghi).
+- Gây Lightning Damage bằng 15% Maximum Life của corpse, trước là 5–14%.
+- Radius vụ nổ cố định 2 m, trước là 1.5–2.1 m.
 
 #### Eternal Flame I
-- Removed 25% less Flammability Magnitude.
-- Ignite Duration increased by 75%, previously 100%.
+- Bỏ 25% less Flammability Magnitude.
+- Ignite Duration tăng 75%, trước là 100%.
 
-#### Eternal Flame III → Inferno
-- No longer belongs to the Eternal Flame Support family.
+#### Eternal Flame III → Conflagration
+- Không còn cùng lineage với Eternal Flame.
 
 #### Exploit Weakness
 - Cost Multiplier 130% → 120%.
 
-#### Fan the Flames
-- Cooldown Charges 5 → 10.
-- Recovers one Charge every 0.2 seconds, previously 0.5 seconds.
+#### Fan The Flames
+- Cooldown uses 5 → 10.
+- Hồi 1 lượt mỗi 0.2 giây, trước là 0.5 giây.
 
 #### Feeding Frenzy II
-- Minions deal 35% more Damage, previously 30%.
-- Minions take 30% more Damage, previously 15%.
+- Minion gây 35% more Damage, trước là 30%.
+- Minion nhận 30% more Damage, trước là 15%.
 
 #### Fist of War III
-- Ancestral Boost Cooldown reduced from 14 to 10 seconds.
+- Cooldown Ancestral Boost giảm từ 14 xuống 10 giây.
 
 #### Fortress II
-- Removed 20% less Area of Effect.
+- Bỏ 20% less AoE.
 
-#### Furious Counterattack
-- Supported Skills can no longer apply the Parried debuff.
+#### Frenzied Riposte
+- Skill được support không còn gây debuff Parried.
 
 #### Fresh Clip
-- Tier I renamed Fresh Clip.
-- Grants 1% more Damage per Bolt reloaded in the past 8 seconds, previously 6 seconds.
+- Tier I đổi tên thành Fresh Clip.
+- 1% more Damage cho mỗi Bolt đã reload trong 8 giây qua, trước là 6 giây.
 
 #### Fresh Clip II → Rapid Clip
-- Grants 2% more Damage per Bolt reloaded in the past 4 seconds.
-- Previously granted 1% more per Bolt within 8 seconds.
+- 2% more Damage cho mỗi Bolt đã reload trong 4 giây qua.
+- Trước là 1% more mỗi Bolt trong 8 giây.
 
 #### Frostfire
-Now consumes all available Freeze consumptions on the enemy.
-- Grants 25% more Ignite Damage.
-- Grants an additional 25% more Ignite Damage per Freeze consumption.
+Giờ consume hết mọi lượt Freeze còn lại trên quái.
+- Cho 25% more Ignite Damage.
+- Mỗi lượt Freeze bị consume cho thêm 25% more Ignite Damage.
 
-#### Frozen Grudge
-- Now supports any Skill that can Hit, previously only Attacks.
+#### Frozen Spite
+- Giờ support mọi skill có thể Hit, trước chỉ Attack.
 
-#### Opportunistic Shot
-- Removed 15% less Projectile Damage.
-- Cost Multiplier increased from 100% to 120%.
+#### Gambleshot
+- Bỏ 15% less Projectile Damage.
+- Cost Multiplier tăng từ 100% lên 120%.
 
 #### Garukhan's Resolve
-- Now belongs to the Combo Finisher family.
-- Requires 12 Combo to use.
+- Giờ thuộc nhóm Combo Finisher.
+- Cần 12 Combo mới dùng được.
 
-#### Crimson Crystal
-- No longer consumes Bleeding.
-- Triggers a Crystal-generating Skill when hitting Bleeding enemies.
-- Now considered a Fragment Skill.
-- Base Radius increased from 1 to 1.5 metres.
+#### Haemocrystals
+- Không còn consume Bleeding.
+- Đánh trúng quái đang Bleeding sẽ trigger skill tạo crystal.
+- Giờ được tính là Shard Skill, Haemocrystals được trigger hoạt động theo luật Shard.
+- Base Radius tăng từ 1 lên 1.5 m.
 
-#### Harmonious Remnants
+#### Harmonic Remnants
 
-| Support | Previous pickup range | New pickup range |
+| Support | Tầm nhặt cũ | Tầm nhặt mới |
 | --- | --- | --- |
 | Tier I | 35% | 40% |
 | Tier II | 35% | 60% |
 
-Tier II no longer provides a 20% chance to generate an additional Remnant.
+Tier II bỏ 20% chance tạo thêm Remnant.
 
 #### Heightened Charges
-- Chance to double Charge consumption benefits increased from 20% to 25%.
+- Chance nhân đôi hiệu ứng khi tiêu Charge tăng từ 20% lên 25%.
 
 #### Holy Descent
-- Consecrated Ground Duration increased from 4 to 8 seconds.
+- Duration của Consecrated Ground tăng từ 4 lên 8 giây.
 
 #### Ice Bite I
-- Now supports triggered Skills as well as manually used Skills.
-- Freezing an enemy grants 25% of Damage as Extra Cold Damage for 6 seconds, previously 5.
-- Freezing a Unique enemy grants 50% more Buff Duration.
+- Giờ support cả skill được trigger lẫn skill tự dùng.
+- Freeze quái cho 25% of Damage as Extra Cold Damage trong 6 giây, trước là 5 giây.
+- Freeze quái Unique cho 50% more Buff Duration.
 
 #### Ice Bite II
-- Now supports triggered Skills.
-- Freezing a Unique enemy grants 50% more Buff Duration.
+- Giờ support skill được trigger.
+- Freeze quái Unique cho 50% more Buff Duration.
 
 #### Ignite
 
-| Support | Previous Flammability Magnitude | New | Ignite deals damage faster |
+| Support | Flammability Magnitude cũ | Mới | Ignite gây damage nhanh hơn |
 | --- | --- | --- | --- |
 | Ignite I | 100% more | 30% more | 20% |
 | Ignite II | 150% more | 40% more | 25% |
-| Ignite III | 200% more | 50% more | 30%, previously 15% |
+| Ignite III | 200% more | 50% more | 30%, trước là 15% |
 
 #### Impending Doom
-- Doom Blast now triggers when a Cursed target dies.
-- Previously triggered when the Curse expired.
+- Doom Blast giờ trigger khi mục tiêu đang bị Curse chết.
+- Trước đây trigger khi Curse hết hạn.
 
 #### Infernal Legion III
-Can now be obtained again.
-- Supported Minions take 20% of Maximum Life as Fire Damage per second.
-- Ignite enemies within 2 metres as though dealing base Fire Damage equal to 15% of their Maximum Life.
+Kiếm được trở lại.
+- Minion được support nhận Fire Damage bằng 20% Maximum Life mỗi giây.
+- Gây Ignite lên quái trong 2 m như thể gây base Fire Damage bằng 15% Maximum Life của minion.
 
 #### Inhibitor → Charge Inhibitor
-- Supports manually used and triggered Skills.
-- Supported Skills deal more Damage while you have Charges.
-- Supported Skills cannot consume Charges.
+- Support cả skill tự dùng lẫn skill được trigger.
+- Skill được support gây more Damage khi bạn đang có Charge.
+- Skill được support không tiêu Charge.
 
-#### Lightning Mastery
-- Gain 25% of Damage as Lightning Damage for 5 seconds when Shocking or Electrocuting an enemy.
-- Previously required killing a Shocked enemy.
+#### Innervate
+- Shock hoặc Electrocute quái thì nhận 25% of Damage as Lightning Damage trong 5 giây.
+- Trước đây phải giết quái đang bị Shock.
 
 #### Jagged Ground
-- Tier I Duration increased from 4 to 8 seconds.
-- Tier II renamed Faulted Ground.
+- Tier I: Duration tăng từ 4 lên 8 giây.
+- Tier II đổi tên thành Fractured Ground.
 
-#### Long Fuse I and II
-- Grenades can now be detonated before their fuse expires while retaining the Damage bonus.
+#### Long Fuse I và II
+- Bỏ giới hạn Grenade phải chờ hết Detonation Time mới nổ. Giờ kích nổ sớm được và vẫn có bonus damage.
 
 #### Mana Flare
-- Now only supports Skills you use yourself.
+- Giờ chỉ support skill bạn tự dùng.
 
-#### Marked for Death
-- Tier I causes Marked enemies to take 30% increased Armour Break.
-- Tier II causes Marked enemies to take 40% increased Armour Break.
-- Previously caused Armour Break equal to 10% and 15% of Physical Hit Damage respectively.
+#### Mark for Death
+- Tier I: quái bị Mark nhận 30% increased Armour Break.
+- Tier II: quái bị Mark nhận 40% increased Armour Break.
+- Trước đây gây Armour Break bằng 10% và 15% Physical Hit Damage.
 
 #### Medved's Felling
-Reworked.
-- Costs 1% Maximum Life per 5 Rage.
-- When the Cost can be paid, gain Rage equal to 20% of Maximum Rage on Melee Hit.
-- Gain 5% increased Attack Speed per 5 Rage.
+Làm lại.
+- Tốn 1% Maximum Life mỗi 5 Rage.
+- Nếu trả được cost, mỗi Melee Hit nhận Rage bằng 20% Maximum Rage.
+- 5% increased Attack Speed mỗi 5 Rage.
 
 #### Morgana's Tempest
-- Removed 35% less Damage.
+- Bỏ 35% less Damage.
 
 #### Muster
-- Now grants supported Undead Minions 7% more Damage per different type of reviving Undead Minion summoned.
-- Previously applied to all reviving Minion types.
+- Undead Minion được support giờ được 7% more Damage cho mỗi loại Undead Minion hồi sinh khác nhau mà bạn đã summon.
+- Trước đây tính mọi loại Minion hồi sinh.
 
-#### Mysticism I and II
-While the supported Skill is active and Energy Shield is full, gain Mysticism.
-- Mysticism grants 15% more Spell Damage and converts Mana Costs into Energy Shield Costs.
-- Tier II grants 35% increased Mysticism Effect.
+#### Mysticism I và II
+Khi skill được support đang hoạt động và Energy Shield đầy, bạn nhận Mysticism.
+- Mysticism cho 15% more Spell Damage và chuyển Mana Cost thành Energy Shield Cost.
+- Tier II cho 35% increased hiệu ứng Mysticism.
 
 #### Nova Projectiles II → Projectile Burst
-- Added Cooldown reduced from 8 to 4 seconds.
+- Cooldown cộng thêm giảm từ 8 xuống 4 giây.
 
-#### Olroth's Faith
-- Supported Skills now cost an additional 500 Runic Ward.
-- Previously cost additional Runic Ward equal to 100% of Life and Mana Costs.
+#### Olroth's Conviction
+- Skill được support giờ tốn thêm 500 Runic Ward.
+- Trước đây tốn thêm Runic Ward bằng 100% Life Cost và Mana Cost.
 
-#### Overload
-- Renamed Overamplification.
+#### Overcharge
+- Đổi tên thành Overamplify.
 
 #### Perfection
-- Maximum stacks 4 → 3.
-- More Damage per stack 5% → 8%.
+- Stack tối đa 4 → 3.
+- More Damage mỗi stack 5% → 8%.
 
 #### Persistent Ground
-- Tier I is now a Tier 3 Support, previously Tier 2.
-- Tier II is now a Tier 5 Support, previously Tier 3.
+- Tier I giờ là Support Tier 3, trước là Tier 2.
+- Tier II giờ là Support Tier 5, trước là Tier 3.
 
 #### Pin I
-- Renamed Pin.
+- Đổi tên thành Pin.
 
-#### Poisonous Burst
-- Pustule Explosion Damage 38–119% → 38–110%.
-- Cooldown 0.1 → 1 second.
-- Adjusted Pustule scaling to make higher-level Gems easier to detonate quickly.
+#### Poison Spores
+- Damage của Pustule Explosion 38–119% → 38–110%.
+- Cooldown 0.1 → 1 giây.
+- Chỉnh cách scale của Pustule khi lên level. Trước đây gem càng cao càng cần nhiều Poison Damage để nổ nhanh, khiến người chơi ngại lên level gem. Vẫn còn nhưng đã đỡ nhiều.
 
 #### Potent Exposure
-- Exposure Effect increased from 20% to 30%.
+- Exposure Effect tăng từ 20% lên 30%.
 
 #### Practical Magic I
-- Heavy Stunning an enemy grants 15% more Spell Damage for 8 seconds.
-- Previously granted increased Spell Damage.
+- Heavy Stun quái cho 15% more Spell Damage trong 8 giây.
+- Trước là increased Spell Damage.
 
-#### Practised Combo
-- Chance to gain an additional Combo on Hit increased from 40% to 50%.
+#### Practiced Combo
+- Chance nhận thêm Combo khi Hit tăng từ 40% lên 50%.
 
 #### Profanity II
-- Renamed Spreading Profanity.
+- Đổi tên thành Pervasive Profanity.
 
 #### Projectile Acceleration I
-- Now grants 40% increased Projectile Speed, previously 40% more.
+- Giờ cho 40% increased Projectile Speed, trước là 40% more.
 
 #### Projectile Acceleration II → Phasing
-- Removed 40% more Projectile Speed.
-- Removed 40% Pierce Chance.
-- Grants 40% increased Projectile Speed.
-- Projectiles do not collide with enemies within 6 metres.
+- Bỏ 40% more Projectile Speed.
+- Bỏ 40% Pierce Chance.
+- Cho 40% increased Projectile Speed.
+- Projectile không va chạm với quái trong vòng 6 m.
 
-#### Projectile Deceleration → Heavy Projectiles
-- Tier I additionally grants 10% more Projectile Damage.
-- Tier II additionally grants 15% more Projectile Damage.
+#### Projectile Deceleration I–II → Heavy Projectiles I–II
+- Tier I cho thêm 10% more Projectile Damage.
+- Tier II cho thêm 15% more Projectile Damage.
 
 #### Punch Through
-- Sitting Duck Magnitude is now 15%, previously 3% per metre of expected Knockback distance.
+- Giờ gây Easy Target với 15% Magnitude, trước là 3% Magnitude mỗi mét Knockback dự kiến.
 
 #### Pursuit III
-- Deal 35% more Melee Damage if you damaged an enemy with a Projectile Attack Recently.
-- Previously granted 30% more if this occurred within 2 seconds.
+- Gây 35% more Melee Damage nếu đã Hit và gây damage bằng Projectile Attack Recently.
+- Bỏ 30% more Melee Damage khi điều kiện đó xảy ra trong 2 giây qua.
 
 #### Raging Cry
-- Now belongs to the Enraged Warcry family.
+- Giờ thuộc nhóm Wrathful Cry.
 
-#### Rakhita's Flow
-- Now only supports Empowered Spells and Attacks, previously any Skill that could Hit.
+#### Rakiata's Flow
+- Giờ chỉ support Spell và Attack được Empower, trước là mọi skill có thể Hit.
 
 #### Rapid Attacks II
-- Increased Attack Speed reduced from 25% to 20%.
+- Increased Attack Speed giảm từ 25% xuống 20%.
 
 #### Rapid Casting III
-- Renamed Shifting Rapid Casting.
+- Đổi tên thành Fluctuating Rapid Casting.
 
 #### Ratha's Assault
-- Removed from the Rapid Attacks family.
-- Can now be combined with Rapid Attacks Supports.
-- Removed 10% increased Attack Speed.
+- Không còn thuộc nhóm Rapid Attacks.
+- Giờ dùng chung được với các support Rapid Attacks.
+- Bỏ 10% increased Attack Speed.
 
 #### Rearm
 
-| Support | Previous | New |
+| Support | Cũ | Mới |
 | --- | --- | --- |
 | Rearm I | 20% chance | 25% Overflowing Chance |
 | Rearm II | 30% chance | 35% Overflowing Chance |
 
-Rearm I is now a Tier 1 Support, previously Tier 3.
+Rearm I giờ là Support Tier 1, trước là Tier 3.
 
-#### Refraction III → Domination
-- Enemies within supported Banners receive 2% Elemental Exposure per 1,000 Armour you possess.
-- Maximum Exposure reduced from 80% to 50%.
-- Removed the separate Refraction Collapse debuff.
+#### Refraction III → Subjugation
+- Quái trong vùng Banner được support chịu 2% Elemental Exposure cho mỗi 1,000 Armour bạn có, tối đa 50%.
+- Bỏ debuff Refraction Breakdown (trước cũng là 2% Exposure mỗi 1,000 Armour nhưng tối đa 80%).
+- Tóm lại: giới hạn Exposure giảm từ 80% xuống 50%, cơ chế còn lại giữ nguyên.
 
 #### Remnant Potency
-- Tier I Remnant Effect 20% → 25%.
-- Tier I Support Tier 2 → 3.
-- Tier II renamed Remnant Resonance.
-- Grants 40% increased Remnant Effect after 5 seconds, previously 30% after 4 seconds.
-- Tier II Support Tier 3 → 5.
+- Tier I: Remnant Effect 20% → 25%.
+- Tier I giờ là Support Gem level 3 (trước: level 2).
+- Tier II đổi tên thành Remnant Resonance.
+- Cho 40% increased Remnant Effect sau 5 giây, trước là 30% sau 4 giây.
+- Tier II giờ là Support Gem level 5 (trước: level 3).
 
-#### Retaliate I and II
-- Tier I grants 35% more Attack Damage while you have Stun Buildup.
-- Tier II grants 40% more Attack Damage while you have Stun Buildup.
-- Previously scaled up to 40% more depending on your Stun meter.
+#### Retaliate I và II
+- Tier I: 35% more Attack Damage khi bạn đang có Stun Buildup.
+- Tier II: 40% more Attack Damage khi bạn đang có Stun Buildup.
+- Trước đây tối đa 40% more, tuỳ thanh Stun của bạn.
 
 #### Retreat III
-- Grants 35% more Projectile Damage if you damaged an enemy with a Melee Hit Recently.
-- Previously granted 30% more within 2 seconds.
+- 35% more Projectile Damage nếu gần đây (Recently) đã gây damage bằng Melee Hit.
+- Trước là 30% more trong 2 giây.
 
 #### Ricochet
 
-| Support | Previous terrain Chain chance | New |
+| Support | Chance Chain qua địa hình cũ | Mới |
 | --- | --- | --- |
 | Ricochet I | 40% | 75% |
 | Ricochet II | 50% | 100% |
 
-Both Cost Multipliers increased from 100% to 120%.
+Cost Multiplier của cả hai tăng từ 100% lên 120%.
 
-#### Rupture
-- Picking up generated Remnants grants 10% increased Life Regeneration Rate for 8 seconds, previously 5.
-- Maximum 100% increased Life Regeneration Rate.
+#### Rip
+- Nhặt Remnant tạo ra cho 10% increased Life Regeneration Rate trong 8 giây, trước là 5 giây.
+- Tối đa 100% increased Life Regeneration Rate.
 
 #### Rising Tempest
-- Grants 12% more Elemental Damage for each different Elemental Skill type used in the past 8 seconds.
-- Previously counted Skills used Recently.
+- Mô tả giờ ghi: skill được support gây 12% more Elemental Damage cho mỗi loại Elemental Skill đã dùng trong 8 giây qua (trước ghi Recently).
+- Cửa sổ thời gian tăng gấp đôi, cơ chế còn lại giữ nguyên.
 
 #### Searing Flame
 
-| Support | Previous Hit penalty | New Hit penalty | Previous Ignite bonus | New Ignite bonus |
+| Support | Phạt Hit cũ | Phạt Hit mới | Bonus Ignite cũ | Bonus Ignite mới |
 | --- | --- | --- | --- | --- |
 | I | 25% less | 10% less | 75% more | 50% more |
 | II | 30% less | 20% less | 100% more | 75% more |
 
 #### Second Wind I–III
-- Description clarified to specify non-Instant Skills that you use yourself.
-- Functionality unchanged.
+- Mô tả giờ ghi là support skill không Instant do bạn dùng. Trước đây liệt kê là không support Unleash, Instant, Triggered và Minion Skill.
+- Chỉ đổi chữ.
 
 #### Selfless Remnants
-- Now a Tier 5 Support, previously Tier 2.
+- Giờ là Support Gem level 5 (trước: level 2).
 
 #### Spectral Volley
-- Removed 60% less Damage when not firing from Spectral Projectiles.
-- Skills fired from Spectral Projectiles now deal 20% less Damage, previously 20% more.
+- Bỏ 60% less Damage khi không bắn từ Spectral Projectile.
+- Skill bắn ra từ Spectral Projectile giờ gây 20% less Damage, trước là 20% more.
 
-#### Splinter Totem I and II
-Removed the following penalties per Totem split.
+#### Splinter Totem I và II
+Bỏ các phạt sau cho mỗi lần Totem tách ra:
 
-| Support | Skill Speed penalty removed | Life penalty removed |
+| Support | Bỏ phạt Skill Speed | Bỏ phạt Life |
 | --- | --- | --- |
 | Tier I | 10% less | 20% less |
 | Tier II | 7% less | 15% less |
 
-#### Skittering Stones
-- Tier I Minion Duration increased from 10 to 20 seconds.
-- Both tiers now trigger whenever an Earth Construct breaks, previously after killing five enemies.
-- Tier II now creates one Skittering Stone, previously two.
-- Improved Minion targeting.
+#### Skittering Stone I và II
+- Tier I: Minion Skittering Stone tồn tại 20 giây (trước: 10).
+- Cả hai tier giờ trigger mỗi khi Stone Construct do skill được support tạo ra vỡ, trước là sau khi giết 5 quái.
+- Tier II giờ tạo 1 Skittering Stone, trước là 2.
+- Minion chọn mục tiêu tốt hơn.
 
-#### Steadfast
-- Tier I more Damage per second increased from 1% to 4%.
-- Tier II increased from 2% to 5%.
+#### Stoicism
+- Tier I: more Damage mỗi giây tăng từ 1% lên 4%.
+- Tier II: từ 2% lên 5%.
 
 #### Stormfire
-- Ignites on enemies Shocked by supported Skills deal 25% of their Fire Damage as Extra Lightning Damage, previously 20%.
+- Ignite lên quái bị skill được support Shock sẽ gây 25% Fire Damage của nó as Extra Lightning Damage, trước là 20%.
 
-#### Streamlined Ammunition
-- Damage penalty changed from 60% less to 50% less.
-- Reload Speed penalty changed from 50% less to 30% less.
+#### Streamlined Rounds
+- Phạt damage đổi từ 60% less thành 50% less.
+- Phạt Reload Speed đổi từ 50% less thành 30% less.
 
 #### Stun III
-- Renamed Relentless Stun.
+- Đổi tên thành Relentless Stun.
 
-#### Stian's Mountain
-- Heavy Stun Threshold while using supported Skills changed from 50% more to 25% more.
+#### Styrn's Mountain
+- Heavy Stun Threshold khi dùng skill được support đổi từ 50% more thành 25% more.
 
-#### Specialised Critical
-- Increased Critical Damage Bonus reduced from 100% to 75%.
+#### Supercritical
+- Increased Critical Damage Bonus giảm từ 100% xuống 75%.
 
 #### Swift Affliction
-- Tiers I and II additionally grant 30% more Damaging Ailment Magnitude.
-- Tier III renamed Sudden Affliction.
+- Tier I và II cho thêm 30% more Damaging Ailment Magnitude.
+- Tier III đổi tên thành Sudden Torment.
 
 #### Tasalio's Rhythm
-- More Damage per stack 10% → 15%.
-- Perfect Timing window reduction per stack 30% → 50%.
-- Maximum stacks 5 → 3.
+- More Damage mỗi stack 10% → 15%.
+- Mỗi stack thu hẹp cửa sổ Perfect Timing 30% → 50%.
+- Stack tối đa 5 → 3.
 
-#### Thrill of the Kill I and II
+#### Thrill of the Kill I và II
+- Thrill of the Kill đổi tên thành Thrill of the Kill I.
 - Gain 25% of Damage as Lightning Damage.
-- Previously applied only to Attacks.
+- Trước đây chỉ áp dụng cho Attack.
 
-#### Ruthlessness
-- Can now support Skills that Empower a specific number of uses of other Skills.
-- Previously supported only Warcries.
+#### Tireless
+- Giờ support được các skill Empower một số lần dùng nhất định của skill khác.
+- Trước đây chỉ support Warcry.
 
-#### Uhtred's Atlas
-- Can no longer support Trigger Gems.
+#### Uhtred's Constellation
+- Không còn support Trigger Gem.
 - Cost Multiplier 100% → 150%.
 
-#### Uhtred's Ritual
-- Grants 20% more Damage if you used a Life Flask within the past 8 seconds.
-- Grants 20% increased Mana Cost Efficiency if you used a Mana Flask within the past 8 seconds.
-- Previously required the corresponding Flask Effect to remain active.
+#### Uhtred's Rite
+- 20% more Damage nếu đã dùng Life Flask trong 8 giây qua.
+- 20% increased Mana Cost Efficiency nếu đã dùng Mana Flask trong 8 giây qua.
+- Trước đây cần hiệu ứng Flask tương ứng còn đang chạy.
 
 #### Upheaval II
-- Renamed Earthshaking Upheaval.
+- Đổi tên thành Seismic Upheaval.
 
 #### Uul-Netol's Embrace
-- Armour Break equal to 5% of supported Chaos Damage, previously 20%.
+- Armour Break bằng 5% Chaos Damage của skill được support, trước là 20%.
 
 #### Vanguard
-Now scales with main Gem Level.
+Giờ scale theo level gem chính.
 
-| Support | Guard on Stun | Guard on Heavy Stun |
+| Support | Guard khi Stun | Guard khi Heavy Stun |
 | --- | --- | --- |
 | Vanguard I | 5–100 | 15–300 |
 | Vanguard II | 5–100 | 15–400 |
 
-Previously scaled with Strength.
+Trước đây scale theo Strength: Vanguard I cho 2 Guard (Stun) và 4 Guard (Heavy Stun) mỗi 10 Strength, Vanguard II cho 2 và 6.
 
 #### Volcanic Eruption
-- Triggered Attack Damage now scales with supported Skill Level.
-- Deals 20–62% Weapon Damage at level 20, previously fixed at 20%.
+- Attack Damage được trigger giờ scale theo level skill được support.
+- Gây 20–62% Weapon Damage ở level 20, trước cố định 20%.
 
-#### Voltaic Accumulation
-- Gain 4 Voltaic Charges per metre moved, previously 2.
-- Maximum Charges increased from 30 to 40.
-- Gain one additional Chain per 40 Voltaic Charges.
+#### Volt
+- Nhận 4 Voltaic Charge mỗi mét di chuyển, trước là 2.
+- Charge tối đa tăng từ 30 lên 40.
+- Cứ 40 Voltaic Charge thì Chain thêm 1 lần.
 
 #### Vorana's Siege
-- More Hit Damage against Isolated targets increased from 20% to 25%.
+- More Hit Damage lên mục tiêu Isolated tăng từ 20% lên 25%.
 
-#### Warding Minions
-- Removed Repeatable tag.
-- Added Cold tag.
+#### Wardbound Minions
+- Bỏ tag Repeating.
+- Thêm tag Cold.
 
 #### Window of Opportunity II
-- More Damage on Perfect Timing increased from 35% to 45%.
-- Removed the Buff granting Deflection Rating equal to 15% of Evasion Rating for 8 seconds.
+- More Damage khi Perfect Timing tăng từ 35% lên 45%.
+- Bỏ buff cho Deflection Rating bằng 15% Evasion Rating trong 8 giây.
 
 #### Withering Touch
-- Removed 25% less Damage.
+- Bỏ 25% less Damage.
 
-#### Xibaqua's Rend
-- Explosion Base Fire Damage increased from 6% to 10% of Corpse Maximum Life.
-- Radius increased from 1.5 to 2 metres.
+#### Xibaqua's Rending
+- Base Fire Damage của vụ nổ tăng từ 6% lên 10% Maximum Life của corpse.
+- Radius tăng từ 1.5 lên 2 m.

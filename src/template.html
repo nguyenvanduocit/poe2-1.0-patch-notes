@@ -2,14 +2,17 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PoE2 1.0 – Patch Notes &amp; Nhận định</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0e0c0a">
+<title>PoE2 1.0 – Patch Notes tiếng Việt &amp; Nhận định</title>
+<meta name="description" content="Patch notes Path of Exile 2 bản 1.0 tiếng Việt và nhận định meta theo poe.ninja.">
 <script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
 <style>
-  :root { --bg:#14110f; --panel:#1d1915; --text:#e8e1d6; --muted:#a39a8c; --accent:#c8a165; --line:#3a3229; --buff:#5fc27e; --nerf:#e06a5f; }
+  :root { --bg:#14110f; --panel:#1d1915; --text:#e8e1d6; --muted:#a39a8c; --accent:#c8a165; --line:#3a3229; --buff:#5fc27e; --nerf:#e06a5f; --hdr:120px; }
   * { box-sizing: border-box; }
-  body { margin:0; background:var(--bg); color:var(--text); font:15px/1.55 -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
-  header { position:sticky; top:0; z-index:10; background:#0e0c0a; border-bottom:1px solid var(--line); }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin:0; background:var(--bg); color:var(--text); font:15px/1.6 -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+  header { position:sticky; top:0; z-index:10; background:#0e0c0a; border-bottom:1px solid var(--line); padding-top: env(safe-area-inset-top); }
   .bar { max-width:1200px; margin:0 auto; padding:12px 20px 0; }
   h1.title { margin:0 0 4px; font-size:20px; color:var(--accent); }
   .warn { font-size:12.5px; color:var(--muted); margin-bottom:10px; }
@@ -17,37 +20,61 @@
   .tab { background:none; border:1px solid var(--line); border-bottom:none; color:var(--muted); padding:8px 18px; font-size:14px; cursor:pointer; border-radius:6px 6px 0 0; }
   .tab.active { background:var(--panel); color:var(--accent); font-weight:600; }
   main { max-width:1200px; margin:0 auto; padding:20px; }
-  .pane { display:none; } .pane.active { display:grid; grid-template-columns: 240px 1fr; gap:24px; }
+  .pane { display:none; } .pane.active { display:grid; grid-template-columns: 240px minmax(0,1fr); gap:24px; }
   #analysis.pane.active { display:block; max-width:900px; }
-  nav.toc { position:sticky; top:130px; align-self:start; max-height:calc(100vh - 150px); overflow:auto; font-size:13px; border-right:1px solid var(--line); padding-right:10px; }
+  nav.toc { position:sticky; top:calc(var(--hdr) + 12px); align-self:start; max-height:calc(100vh - var(--hdr) - 24px); overflow:auto; font-size:13px; border-right:1px solid var(--line); padding-right:10px; }
   nav.toc a { display:block; color:var(--muted); text-decoration:none; padding:2px 0; }
   nav.toc a.h2 { color:var(--accent); font-weight:600; margin-top:10px; }
   nav.toc a.h3 { padding-left:10px; }
   nav.toc a:hover { color:var(--text); }
-  .search { width:100%; padding:9px 12px; margin-bottom:16px; background:var(--panel); border:1px solid var(--line); color:var(--text); border-radius:6px; font-size:14px; }
+  .tools { position:sticky; top:var(--hdr); z-index:5; background:var(--bg); padding:8px 0; display:flex; gap:8px; }
+  .search, .jump { padding:9px 12px; background:var(--panel); border:1px solid var(--line); color:var(--text); border-radius:6px; font-size:16px; }
+  .search { flex:1; min-width:0; }
+  .jump { display:none; max-width:45%; }
+  .count { font-size:12px; color:var(--muted); margin:-2px 0 8px; min-height:1em; }
+  h2, h3, h4, .card { scroll-margin-top: calc(var(--hdr) + 70px); }
   h2 { color:var(--accent); border-bottom:2px solid var(--line); padding-bottom:4px; margin-top:32px; }
   h3 { color:#d9c3a0; margin-top:24px; }
-  h4 { margin:18px 0 4px; color:#f0e6d6; }
-  .card { background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:4px 14px 10px; margin:10px 0; }
-  table { border-collapse:collapse; width:100%; margin:8px 0; font-size:13.5px; }
+  h4 { margin:14px 0 4px; color:#f0e6d6; }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:2px 14px 10px; margin:10px 0; }
+  .tw { overflow-x:auto; -webkit-overflow-scrolling:touch; margin:8px 0; }
+  table { border-collapse:collapse; width:100%; font-size:13.5px; }
   th, td { border:1px solid var(--line); padding:5px 8px; text-align:left; vertical-align:top; }
-  th { background:#2a241e; color:var(--accent); }
+  th { background:#2a241e; color:var(--accent); white-space:nowrap; }
   tr:nth-child(even) td { background:#1a1613; }
   ul { padding-left:20px; margin:4px 0; }
+  li { margin:2px 0; }
   blockquote { margin:10px 0; padding:8px 14px; border-left:4px solid var(--accent); background:#221c16; color:var(--muted); }
   .buff { color:var(--buff); font-weight:600; } .nerf { color:var(--nerf); font-weight:600; }
+  mark { background:#5a4320; color:inherit; border-radius:2px; }
   .hidden { display:none !important; }
-  footer { max-width:1200px; margin:30px auto; padding:0 20px; color:var(--muted); font-size:12px; }
+  footer { max-width:1200px; margin:30px auto; padding:0 20px calc(20px + env(safe-area-inset-bottom)); color:var(--muted); font-size:12px; }
   a { color:var(--accent); }
-  @media (max-width: 800px) { .pane.active { display:block; } nav.toc { display:none; } }
+  .top { position:fixed; right:16px; bottom:calc(16px + env(safe-area-inset-bottom)); width:44px; height:44px; border-radius:50%; border:1px solid var(--line); background:#2a241e; color:var(--accent); font-size:20px; display:none; z-index:20; }
+  @media (max-width: 860px) {
+    body { font-size:14.5px; }
+    .bar { padding:8px 12px 0; }
+    h1.title { font-size:16px; }
+    .warn { font-size:11px; margin-bottom:6px; line-height:1.4; }
+    .tab { flex:1; padding:9px 8px; }
+    main { padding:10px 12px; }
+    .pane.active { display:block; }
+    nav.toc { display:none; }
+    .jump { display:block; }
+    .card { padding:2px 10px 8px; }
+    h2 { font-size:19px; } h3 { font-size:16.5px; } h4 { font-size:15px; }
+    table { font-size:12.5px; }
+    th, td { padding:4px 6px; }
+    .top { display:block; }
+  }
 </style>
 </head>
 <body>
 <header><div class="bar">
   <h1 class="title">Path of Exile 2 – 1.0 Patch Notes</h1>
-  <div class="warn">Bản dịch không chính thức từ patch notes tiếng Trung (r/PathOfExile2, 07/12/2026). Tên gem có thể dịch sai, số liệu có thể đổi khi GGG ra bản chính thức. Ra mắt: 11/12/2026.</div>
+  <div class="warn">Dịch từ patch notes Tencent (poe2db). Tên mới của 1.0 chưa có bản tiếng Anh chính thức nên có thể khác. Ra mắt 11/12/2026.</div>
   <div class="tabs">
-    <button class="tab active" data-tab="data">Data change</button>
+    <button class="tab active" data-tab="data">Thay đổi</button>
     <button class="tab" data-tab="analysis">Nhận định</button>
   </div>
 </div></header>
@@ -56,14 +83,20 @@
   <section id="data" class="pane active">
     <nav class="toc" id="toc"></nav>
     <div>
-      <input class="search" id="search" placeholder="Lọc theo tên skill, support, unique, item… (vd: Twister, Muster, Headhunter)">
+      <div class="tools">
+        <input class="search" id="search" type="search" placeholder="Lọc: Twister, Muster, Headhunter…" autocomplete="off">
+        <select class="jump" id="jump" aria-label="Nhảy tới mục"><option value="">Mục lục…</option></select>
+      </div>
+      <div class="count" id="count"></div>
       <div id="data-content"></div>
     </div>
   </section>
   <section id="analysis" class="pane"><div id="analysis-content"></div></section>
 </main>
 
-<footer>Nguồn: r/PathOfExile2 – "Patch Notes 1.0 in English | From Chinese Translation" (phần 2/3, 3/3) và poe.ninja (Forbidden Rites). Không liên kết với Grinding Gear Games.</footer>
+<button class="top" id="top" aria-label="Lên đầu trang">↑</button>
+
+<footer>Nguồn: <a href="https://poe2db.tw/us/Version_1.0.0">poe2db – Version 1.0.0</a> (dịch từ patch notes Tencent), bài dịch trên r/PathOfExile2, và số liệu build từ poe.ninja (Forbidden Rites). Không liên kết với Grinding Gear Games.</footer>
 
 <script type="text/markdown" id="md-data">
 {{DATA}}
@@ -72,15 +105,18 @@
 {{ANALYSIS}}
 </script>
 <script>
-  const slug = s => s.toLowerCase().replace(/[^\w]+/g, "-").replace(/^-|-$/g, "");
+  const slug = s => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/đ/g, "d").replace(/[^\w]+/g, "-").replace(/^-|-$/g, "");
   const dataEl = document.getElementById("data-content");
+  const anEl = document.getElementById("analysis-content");
   dataEl.innerHTML = marked.parse(document.getElementById("md-data").textContent);
-  document.getElementById("analysis-content").innerHTML = marked.parse(document.getElementById("md-analysis").textContent);
+  anEl.innerHTML = marked.parse(document.getElementById("md-analysis").textContent);
 
-  // Wrap each h4 and its content into a card for filtering
-  const nodes = [...dataEl.childNodes];
+  // Wrap tables for horizontal scrolling on small screens
+  document.querySelectorAll("table").forEach(t => { const w = document.createElement("div"); w.className = "tw"; t.parentNode.insertBefore(w, t); w.appendChild(t); });
+
+  // Wrap each h4 and its content into a card
   let card = null;
-  for (const n of nodes) {
+  for (const n of [...dataEl.childNodes]) {
     if (n.nodeType === 1 && /^H[123]$/.test(n.tagName)) { card = null; continue; }
     if (n.nodeType === 1 && n.tagName === "H4") {
       card = document.createElement("div"); card.className = "card";
@@ -89,20 +125,40 @@
     if (card) card.appendChild(n);
   }
 
-  // TOC
-  const toc = document.getElementById("toc");
+  // TOC + mobile jump menu
+  const toc = document.getElementById("toc"), jump = document.getElementById("jump");
   dataEl.querySelectorAll("h2, h3").forEach(h => {
     h.id = slug(h.textContent);
     const a = document.createElement("a");
     a.href = "#" + h.id; a.textContent = h.textContent; a.className = h.tagName.toLowerCase();
     toc.appendChild(a);
+    const o = document.createElement("option");
+    o.value = h.id; o.textContent = (h.tagName === "H3" ? "  · " : "") + h.textContent;
+    jump.appendChild(o);
   });
+  jump.addEventListener("change", () => { if (jump.value) document.getElementById(jump.value).scrollIntoView({ behavior: "smooth" }); jump.value = ""; });
 
-  // Search filter
+  // Search: filter cards and individual list items / rows
+  const units = [...dataEl.querySelectorAll(".card")];
+  const looseItems = [...dataEl.querySelectorAll(":scope > ul > li, :scope > p, :scope > .tw tr:not(:first-child)")];
+  const sections = [...dataEl.querySelectorAll(":scope > h2, :scope > h3, :scope > ul, :scope > .tw, :scope > blockquote")];
+  const count = document.getElementById("count");
+  let timer;
   document.getElementById("search").addEventListener("input", e => {
-    const q = e.target.value.trim().toLowerCase();
-    dataEl.querySelectorAll(".card").forEach(c => c.classList.toggle("hidden", q && !c.textContent.toLowerCase().includes(q)));
-    dataEl.querySelectorAll(":scope > p, :scope > ul, :scope > table, :scope > h2, :scope > h3").forEach(el => el.classList.toggle("hidden", !!q && !el.textContent.toLowerCase().includes(q) && !/^H[23]$/.test(el.tagName)));
+    clearTimeout(timer);
+    timer = setTimeout(() => {
+      const q = e.target.value.trim().toLowerCase();
+      let n = 0;
+      units.forEach(c => { const hit = !q || c.textContent.toLowerCase().includes(q); c.classList.toggle("hidden", !hit); if (q && hit) n++; });
+      looseItems.forEach(el => { const hit = !q || el.textContent.toLowerCase().includes(q); el.classList.toggle("hidden", !hit); if (q && hit) n++; });
+      sections.forEach(el => {
+        if (!q) return el.classList.remove("hidden");
+        if (el.tagName === "UL") el.classList.toggle("hidden", !el.querySelector("li:not(.hidden)"));
+        else if (el.classList.contains("tw")) el.classList.toggle("hidden", !el.querySelector("tr:not(:first-child):not(.hidden)"));
+        else el.classList.toggle("hidden", true);
+      });
+      count.textContent = q ? `${n} kết quả cho “${e.target.value.trim()}”` : "";
+    }, 120);
   });
 
   // Tabs
@@ -112,6 +168,13 @@
   };
   document.querySelectorAll(".tab").forEach(b => b.onclick = () => { show(b.dataset.tab); history.replaceState(null, "", b.dataset.tab === "analysis" ? "#nhan-dinh" : location.pathname); window.scrollTo(0, 0); });
   if (location.hash === "#nhan-dinh") show("analysis");
+
+  // Header height for sticky offsets
+  const setHdr = () => document.documentElement.style.setProperty("--hdr", document.querySelector("header").offsetHeight + "px");
+  setHdr(); addEventListener("resize", setHdr);
+
+  // Back to top
+  document.getElementById("top").onclick = () => window.scrollTo({ top: 0, behavior: "smooth" });
 </script>
 </body>
 </html>

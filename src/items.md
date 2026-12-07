@@ -1,484 +1,408 @@
-## 12. Unique Item Changes
+## 11. Thay đổi Unique
 
-### General
-The Runemaster base types of Beginningless Time, Solitude and Axiom's End have been improved.
+#### Runemaster base của Ab Aeterno, All Alone, Sine Aequo
+- Cả ba base Runemaster đều được buff.
 
-#### Beginningless Time
-- Movement Speed 15–30% → 30%.
-- Existing items can be updated with a Divine Orb.
+#### Ab Aeterno
+- 30% increased Movement Speed (trước: 15–30%).
+- Đồ cũ dùng Divine Orb để cập nhật giá trị.
 
-#### Eye of the Arctic
-- Grants Werewolf Pack, summoning Werewolf Companions.
-- Werewolves explode on death, dealing Cold Damage.
-- Can be Empowered by Lunar Blessing.
-- Added Pack Leader modifier.
-- Spirit reduced from +100 to +60.
-
-Using a Divine Orb on an existing version can lower its Spirit without adding the new functionality.
+#### The Polar Eye
+- Thêm skill **Werewolf Pack**: summon một bầy Werewolf Companion. Werewolf phát nổ khi chết, gây Cold Damage, và được Lunar Blessing Empower.
+- Thêm unique mod Pack Leader.
+- Spirit giảm còn +60 (trước: +100).
+- Đồ cũ dùng Divine Orb sẽ giảm Spirit xuống nhưng **không** nhận các thay đổi khác.
 
 #### Atziri's Acuity
-- Can no longer obtain Chance to Bleed on Hit as a mutated modifier.
-- Replaced with 30–50% increased Bleeding Magnitude.
+- Không còn roll được mod Mutated "chance to inflict Bleeding on Hit".
+- Mod thay thế: 30–50% increased Bleeding Magnitude.
 
-#### Born of Fury
-- No longer passively leaves Ignited Ground while moving.
-- Grants Flamewalker, creating Ignited Ground with every step.
-- Ignites inflicted by this Skill can spread.
-- +40–60 Armour.
-- 25% of Armour also applies to Fire Damage.
-- Cannot be inflicted with Flammability.
-
-Existing versions are unaffected.
+#### Birth of Fury
+- Không còn tự để lại Ignited Ground khi chạy. Thay vào đó cho skill **Firewalker**: sải bước trong vinh quang của Ngamahu, mỗi bước để lại Ignited Ground. Ignite từ skill này lan được.
+- Thêm +40–60 Armour, 25% Armour cũng áp dụng cho Fire Damage, và không bị dính Flammability.
+- Đồ cũ không bị ảnh hưởng.
 
 #### Blackflame
-- Your Withered debuffs also increase Fire Damage taken from Hits.
-- Previously applied to all Fire Damage.
+- Withered bạn gây giờ khiến quái nhận thêm Fire **Hit** Damage (trước: mọi Fire Damage).
 
-#### Blood Debt
-Reworked.
-- 80–100% increased Armour.
-- +180–220 Maximum Life.
-- Enemies in your Presence have at least 10% of Life reserved.
-- Attacks gain Added Physical Damage equal to 25–33% of their Life Cost.
-- Grants Blood Magic.
+#### Blood Price
+Làm lại. Đồ cũ không bị ảnh hưởng.
+- 80–100% increased Armour, +180–220 Maximum Life.
+- Quái trong Presence của bạn bị Reserve ít nhất 10% Life.
+- Attack nhận Added Physical Damage bằng 25–33% Life Cost của chúng.
+- Có Blood Magic.
 
-Existing versions are unaffected.
+#### The Candlemaker
+- 30–50% increased Fire Damage (trước: 20–40%).
+- Thêm skill **Chandler's Flame**: phun lửa từ tay, gây Ignite quái phía trước. Channel càng lâu lửa càng mạnh. Nếu có Fire Infusion thì tiêu nó để tăng mạnh vùng và gây Exposure.
+- Đồ cũ dùng Divine Orb để cập nhật Fire Damage.
 
-#### Candlemaker
-- Increased Fire Damage 20–40% → 30–50%.
-- Grants Candlemaker's Flame.
-- Channels a stream of fire that becomes stronger over time.
-- Can consume a Fire Infusion to significantly increase Area and apply Exposure.
-
-#### Crown of the Crimson Sun
-- Removed Accuracy Rating.
+#### Corona of the Red Sun
+Đồ cũ không bị ảnh hưởng.
+- Bỏ Accuracy Rating.
 - 40–60% increased Armour.
-- Leech 5–15% of Physical Attack Damage against Ignited enemies as Life.
-- Life Leech now calculates recovery from both Physical and Fire Damage.
-
-Existing versions are unaffected.
+- Leech 5–15% Physical Attack Damage lên quái bị Ignite thành Life. Life Leech giờ tính hồi theo cả Fire lẫn Physical Damage.
 
 #### Coward's Legacy
+Đồ cũ không bị ảnh hưởng.
 - 5% increased Movement Speed.
-- You are Cursed with Despair.
-- You always count as being on Low Life, previously only while below 75% Maximum Life.
-
-Existing versions are unaffected.
+- Bạn bị Curse Despair.
+- Bạn **luôn** được tính là Low Life (trước: chỉ khi còn 75% Maximum Life trở xuống).
 
 #### Doedre's Tenure
-- Spells have +0.1 seconds to total Cast Time.
-- Previously granted 15–25% reduced Cast Speed.
-
-Existing versions are unaffected.
+- +0.1 giây vào tổng Spell Cast Time (trước: 15–25% reduced Cast Speed). Đồ cũ không bị ảnh hưởng.
 
 #### Edyrn's Tusks
-- Removed 50% Chance to Bleed on Hit.
-- Existing versions are unaffected.
+- Bỏ 50% chance gây Bleeding khi Hit. Đồ cũ không bị ảnh hưởng.
 
 #### Empire's Grasp
-- Removed 10–20% increased Global Physical Damage.
-- Knocking back Fully Armour Broken enemies applies Armour Shred.
+- Bỏ 10–20% increased Global Physical Damage.
+- Knockback quái đã Fully Broken Armour sẽ gây Sundered Armour.
+- Đồ cũ không bị ảnh hưởng.
 
-Existing versions are unaffected.
-
-#### Ezomyte Peak
+#### Ezomyr's Glory
 - +100–160 Stun Threshold.
-- Increased Area of Effect 10–20% → 15–25%.
+- 15–25% increased AoE (trước: 10–20%). Đồ cũ dùng Divine Orb để cập nhật.
 
 #### Foxshade
-- Movement Speed while on Full Life 10% → 20%.
-- Evasion Rating +50–70 → +80–120.
+- 20% increased Movement Speed khi Full Life (trước: 10%).
+- +80–120 Evasion Rating (trước: +50–70). Đồ cũ dùng Divine Orb để cập nhật.
 
-#### Ghostwrithe-like Shadow Armour
-- Now grants 100–150% increased Evasion and Energy Shield, previously only Evasion.
-- This modifier change applies to existing versions.
-- Evasion Rating is doubled while Sprinting.
-- Grants Shadow Illusion.
-- Dodge Rolling creates a temporary Shadow with 1 Life.
-- Shadows explode when destroyed by enemy Hits.
-- Being hit while Sprinting also triggers the explosion.
+#### Gloomform
+- 100–150% increased Evasion và Energy Shield (trước: chỉ Evasion). **Áp dụng cả cho đồ cũ.**
+- Evasion Rating nhân đôi khi đang Sprint.
+- Thêm skill **Shadow Illusion**: mỗi lần Dodge Roll tạo một Shade tồn tại ngắn, có 1 Life, phát nổ nếu bị quái Hit vỡ. Bị Hit khi đang Sprint cũng gây vụ nổ tương tự.
 
 #### Headhunter
 
-| Modifier | Previous | New |
+| Mod | Cũ | Mới |
 | --- | --- | --- |
 | Strength | +20–40 | +10–20 |
 | Dexterity | +20–40 | +10–20 |
 
-- Divine Orbs can lower existing values.
-- Corrupting Headhunter can now grant a special Corrupted Enchantment that replaces one specific stolen modifier with another.
+- Dùng Divine Orb lên đồ cũ có thể làm giá trị tệ đi.
+- Corrupt Headhunter giờ có chance ra một Corrupted Enchantment đặc biệt, thay một mod Leech nhất định bằng một mod nhất định khác.
 
 #### Icefang Orbit
-- Removed 10–20% Chance to Poison on Hit.
-- Added 25–35% increased Poison Magnitude.
+- Bỏ 10–20% chance Poison khi Hit, thay bằng 25–35% increased Poison Magnitude. Đồ cũ dùng Divine Orb để cập nhật.
 
-#### Idle Hands
-- Grants 12% increased Skill Speed while on Full Mana, previously 25% increased Attack Speed.
-- Grants Idle Hands, periodically creating puppets that cast one of your eligible Spells.
-- Each different Spell cast by a puppet grants a stacking Skill Speed Buff.
-- Eligible Spells must be damaging, non-Channelling, non-Buff Skills without a Cooldown.
+#### The Wasted Hours
+- 12% increased Skill Speed khi Full Mana, bỏ 25% increased Attack Speed khi Full Mana.
+- Thêm skill **Idle Hands**: tay bạn tự hoạt động, định kỳ tạo một Puppet của bạn cast một Spell từ bộ vũ khí đang dùng đầu tiên. Mỗi lần Puppet cast một Spell khác, bạn nhận một stack buff tăng Skill Speed. Puppet chỉ cast Spell gây damage mà bạn cast được, không Channelling, không phải Buff, không có Cooldown.
 
 #### Infinite Pursuit
-- 10–20% increased Hazard Critical Hit Chance.
-- 50% increased Hazard Critical Damage Bonus.
-- Grants Bone Spear Field, creating persistent Bone Spears that explode on contact, inflicting Maim and Impale.
-- Removed increased chance to suffer Ailments.
-- Removed 25% Movement Speed while affected by an Ailment.
-- Base Movement Speed 10% → 15%.
+- 10–20% increased Crit Chance và 50% increased Crit Damage Bonus cho Hazard.
+- Thêm skill **Bone Spear Thicket**: dậm đất làm một bãi Bone Spear trồi lên phía trước. Spear tồn tại một lúc và nổ khi quái chạm vào, gây damage kèm Maim và Impale.
+- Bỏ increased chance bị dính Ailment khi bị Hit, bỏ 25% increased Movement Speed khi đang bị Ailment.
+- 15% increased Movement Speed (trước: 10%). Đồ cũ dùng Divine Orb để cập nhật.
 
-#### Arc Guardian
-- Removed alternating 40% less Damage Taken effects.
-- Grants Runic Flow.
-- Hit Damage reduction cycles between 40% and 10%.
-- Damage over Time reduction cycles between 10% and 40% over 10 seconds before decreasing again.
+#### Keeper of the Arc
+- Bỏ hiệu ứng luân phiên mỗi 5 giây (40% less Damage taken from Hits hoặc 40% less Damage taken).
+- Thêm **Runic Surge**: nhận 40% less Damage từ Hit, mức giảm này giảm dần về 10% rồi tăng lại 40%. Đồng thời nhận 10% less Damage over Time, tăng dần lên 40% trong 10 giây rồi giảm lại.
 
 #### Killjoy
-- Base changed to Strapped Wraps.
-- Level requirement 16 → 45.
-- Gain 25–35 Life per Kill.
-- Increased Evasion and Energy Shield 30–60% → 70–100%.
-- Maximum Life +30–50 → +60–90.
+- Đổi base sang Buckled Wraps, level yêu cầu 45 (trước: 16), +25–35 Life mỗi quái giết. Các thay đổi này không áp dụng cho đồ cũ.
+- 70–100% increased Evasion và Energy Shield (trước: 30–60%), +60–90 Maximum Life (trước: +30–50). Đồ cũ dùng Divine Orb để lấy giá trị mới.
 
-#### Royal Guard → Biting Gale
-Reworked.
-- 70–100% increased Armour.
-- +60–80 Maximum Life.
-- +10–15% to all Elemental Resistances.
-- All Hits against you are Deflected while you have Endurance Charges.
-- Deflection prevents 10% less Damage.
-- Lose one Endurance Charge when taking damage from a Deflected Hit.
+#### Kingsguard → Biting Gale
+Làm lại và đổi tên.
+- 70–100% increased Armour, +60–80 Maximum Life, +10–15% all Elemental Resistances.
+- Khi có Endurance Charge, mọi Hit vào bạn đều bị Deflect.
+- 10% reduced lượng damage được Deflection chặn.
+- Mất 1 Endurance Charge khi nhận damage từ một Hit bị Deflect.
 
-#### Chivalrous Knight
-- Removed Iron Reflexes.
-- Gain one Courage per metre travelled.
-- Courage replaces Rage.
-- Each Courage grants 1% more Armour and Evasion, up to 40%.
+#### Knight-errant
+- Bỏ Iron Reflexes.
+- Mỗi mét di chuyển nhận 1 Valour. Valour thay thế Rage, mỗi điểm cho 1% more Armour và Evasion, tối đa 40% more.
+- Luân phiên mỗi 5 giây giữa: 100% increased Armour / 100% increased Evasion Rating / +30–50 Stun Threshold và Ailment Threshold.
 
-The following bonuses rotate every 5 seconds:
-- 100% increased Armour.
-- 100% increased Evasion Rating.
-- +30–50 Stun and Ailment Threshold.
+#### Melting Maelstrom
+- Chỉ có 1 Flask Effect hoạt động cùng lúc (trước: không giới hạn).
 
-#### Dissolving Vortex
-- Limited to one active Flask Effect at a time, previously unlimited.
-
-#### Mairis' Wife
-- Grants Executioner, increasing Culling Threshold by 100% and increasing Damage against Low Life enemies.
-- No longer directly grants 100% increased Culling Threshold.
+#### Myris Uxor
+- Thêm buff **Executioner**: 100% increased Culling Strike Threshold và increased Damage lên quái Low Life.
+- Không còn trực tiếp cho 100% increased Culling Strike Threshold. Đồ cũ không bị ảnh hưởng.
 
 #### Nightscale
-- Increased Critical Hit Chance reduced from 30–50% to 30–40%.
+- 30–40% increased Critical Hit Chance (trước: 30–50%). Nếu thực sự muốn thì đồ cũ dùng Divine Orb để cập nhật.
 
 #### Obern's Bastion
-- Grants Bastion of Light.
-- Charges while stationary.
-- At full charge, creates Consecrated Ground and grants Life Regeneration, Movement Speed, Elemental Ailment Immunity and Light Stun Immunity.
+- Thêm skill **Bastion of Light**: đứng yên thì bắt đầu sạc. Sạc đầy thì tạo Consecrated Ground dưới chân và cho buff Bastion of Light: Life Regeneration, Movement Speed, miễn nhiễm Elemental Ailment và miễn nhiễm Light Stun.
 
-#### The Chosen One
-- Base Critical Hit Chance +5–8% → +3–7%.
+#### The Ordained
+- +3–7% base Critical Hit Chance (trước: +5–8%).
 
-#### Feathered Serpent
-- Grants Venomous Serpent Lord.
-- Stores venom while Sprinting.
-- When Sprinting ends, releases stored venom, damaging nearby enemies and inflicting Corrupted Poison.
-- Chaos Resistance is listed as +17–31% in both the previous and new values in the Chinese source.
+#### Quatl's Molt
+- Thêm skill **Venomous Serpent**: tích nọc độc khi Sprint. Hết Sprint thì skill được trigger, xả nọc gây damage lên quái xung quanh và gây Corrupting Poison.
+- Chaos Resistance +17–31% (trước: +17–31%, bản nguồn ghi như vậy). Đồ cũ dùng Divine Orb có thể roll Chaos Res cao hơn nhưng không nhận skill mới.
 
-#### Murder of Crows
-- Description now specifies the number of Ravens that can join the flock.
+#### The Raven's Flock
+- Mô tả giờ ghi số Raven tối đa nhập đàn được.
 
 #### Redemption
-- Gain one stack of Explosive Rhythm every 1–2 Grenade Skill uses, previously every 2–3.
+- Cứ 1–2 lần dùng Grenade nhận 1 stack Explosive Rhythm (trước: 2–3). Đồ cũ dùng Divine Orb để cập nhật.
 
-#### Runic Hunter's Call
-- Increased Effect of Socketed Runes reduced from 200% to 100%.
+#### The Runeseeker's Call
+- 100% increased hiệu ứng Rune gắn vào (trước: 200%).
 
 #### Seed of Cataclysm
-- Increased Spell Critical Hit Chance reduced from 30–50% to 25–40%.
+- 25–40% increased Spell Crit Chance (trước: 30–50%). Đồ cũ dùng Divine Orb để cập nhật.
 
-#### Watchtower
-- Removed Accuracy Rating.
-- Ignites deal Damage 10% faster per Ignite inflicted Recently, up to 200%.
-- Fire Resistance increased from 20% to 20–30%.
+#### The Sentry
+- Bỏ Accuracy. Giờ Ignite của bạn gây damage nhanh hơn 10% cho mỗi Ignite gây ra Recently, tối đa 200%. Đồ cũ không bị ảnh hưởng.
+- +20–30% Fire Resistance (trước: 20%). Đồ cũ dùng Divine Orb để cập nhật.
 
-#### Seal of the Elements
-Previously, eligible Wind Skills were automatically treated as Empowered by all three Elemental Ground Effects. They now individually have:
-- 25–50% chance to count as Empowered by Ignited Ground.
-- 25–50% chance to count as Empowered by Shocked Ground.
-- 25–50% chance to count as Empowered by Chilled Ground.
+#### The Taming
+- Bỏ hiệu ứng cho Wind Skill được tính là Empowered bởi cả Ignited, Shocked và Chilled Ground cùng lúc. Giờ mỗi loại có riêng:
+  - 25–50% chance được tính là Empowered bởi Ignited Ground.
+  - 25–50% chance được tính là Empowered bởi Shocked Ground.
+  - 25–50% chance được tính là Empowered bởi Chilled Ground.
 
-#### Tangled Tongue
-- Critical Hit Chance +5–8% → +4–6%.
+#### Tangletongue
+- +4–6% Critical Hit Chance (trước: +5–8%).
 
 #### Thunderstep
-Reworked and obtainable again.
-- 80–100% increased Evasion.
-- 15–25% increased Movement Speed.
-- +10–15 Dexterity.
-- +30–50% Lightning Resistance.
-- Grants Thunder Impact.
-- Landing after using an airborne Skill triggers an Attack that deals damage independently of your equipped weapon and creates Shocked Ground.
+Làm lại và kiếm được trở lại. Đồ cũ không bị ảnh hưởng.
+- 80–100% increased Evasion Rating, 15–25% increased Movement Speed, +10–15 Dexterity, +30–50% Lightning Resistance.
+- Thêm skill **Thunderous Impact**: trigger khi tiếp đất sau skill Leap, slam xuống đất gây Attack Damage không dựa vào vũ khí và để lại Shocked Ground.
 
 #### Tidebreaker
-- Increased Physical Damage 120–150% → 140–180%.
-- Grants Falling Anchor.
-- Heavy Stunning a Rare or Unique enemy summons a giant anchor after a short delay, dealing massive damage and Crushing enemies.
+- 140–180% increased Physical Damage (trước: 120–150%). Đồ cũ dùng Divine Orb để cập nhật.
+- Thêm skill **Plummeting Anchor**: sau khi Heavy Stun quái Rare hoặc Unique, Sea King giúp bạn gọi một mỏ neo khổng lồ. Sau một lúc, neo rơi xuống mục tiêu và Slam, gây damage cực lớn và Crush quái.
 
-#### Unborn Lich
-- Desecrated prefix granting 20–30% Chance to Bleed replaced with 40–50% increased Pin Buildup.
+#### The Unborn Lich
+- Prefix Desecrated không còn cho 20–30% chance Bleeding khi Hit, thay bằng 40–50% increased Pin buildup.
 
-#### Vein Puncture
-- Removed 10–20% Chance to Bleed.
-- Bleeding enemies killed by your Hits now Shatter.
+#### Venopuncture
+- Bỏ 10–20% chance Bleeding khi Hit. Giờ quái đang Bleeding bị bạn Hit chết sẽ Shatter. Đồ cũ không bị ảnh hưởng.
 
-## 13. Item Changes
+## 12. Thay đổi Item
 
-### Crafting changes
-- Celestial Alloy applied to Martial Weapons now grants 5–8% increased Critical Hit Chance instead of Attack Speed.
-- Swift Alloy applied to Belts no longer grants 0.75–1 Flask Charges per second.
-- Cold, Fire, Lightning and Void Solvents now convert exactly one random modifier to the corresponding type.
-- Fracturing Orbs now require Rare items with at least four **fracturable modifiers**, previously four modifiers of any kind.
-- Desecrated Modifiers explicitly state that they cannot be Fractured.
-- Runes crafted through Olroth's Legacy can no longer be socketed into the Unique item that provided that Rune.
-- Added seven new Legacy Runes.
+### Crafting
+- Celestial Alloy dùng lên Martial Weapon giờ cho 5–8% increased Critical Hit Chance (trước: 5–8% increased Attack Speed).
+- Swift Alloy dùng lên Belt không còn cho 0.75–1 Flask Charge mỗi giây.
+- Chilling Flux, Blazing Flux, Crackling Flux và Void Flux giờ mỗi loại đổi 1 mod ngẫu nhiên sang loại tương ứng, không còn tạo được nhiều mod cùng loại.
+- Fracturing Orb giờ chỉ dùng được lên đồ Rare có ít nhất 4 mod **có thể Split** (trước: chỉ cần 4 mod).
+- Mô tả mod Desecrated giờ ghi rõ là không Split được.
+- Rune tạo từ Aldur's Legacies không còn gắn được vào chính unique cùng tên đã cho ra Rune đó.
+- Thêm 7 Rune mới vào Aldur's Legacies.
 
-### Legacy Rune changes
+### Legacy Rune
 
-| Rune | Change |
+| Rune | Thay đổi |
 | --- | --- |
-| Bristled Boarhide | Removed 10 Rage when Critically Hit. Now regenerate 1 Life per second per Rage |
-| Limitbreaker | Hit Damage bypassing Energy Shield while below half ES 25% → 20% |
-| Ascetic's Treads | 66% reduced Effect of Slowing Debuffs instead of complete Slow immunity |
-| Boar Hunting Club | Critical Hit Chance +5% → +3% |
-| Runic Hunter's Call | Socketed Rune Effect on Wands 75% → 65% |
-| Royal Guard | Disabled, existing versions unaffected |
-| Smiling Knight | Critical Hits have 50% chance to Aggravate Bleeding, previously 100%. Bonded Critical Hit Chance 20% → 15% |
-| Edyrn's Tusks | Removed Bleed Chance and reduced Slow Effect. Added 120–160 Physical Thorns Damage |
-| Blood Thorn | Added Physical Damage 4–8 → 10–17. Removed Bleed on Hit. Bonded modifier grants +5% Thorns Critical Hit Chance |
-| Nemesis | Renamed Legacy of the Runefather's Eye |
-| Venomous Bloom | Bonded modifier grants +10 Strength instead of Bleed Chance |
+| Legacy of Bristleboar | Bỏ +10 Rage khi bị Crit. Mỗi điểm Rage giờ còn cho 1 Life Regeneration mỗi giây |
+| Legacy of Rulebreaker | 20% Hit Damage nhận vào bỏ qua Energy Shield khi ES dưới một nửa (trước: 25%) |
+| Legacy of Ascetic's Tread | 66% reduced Slow Potency của debuff lên bạn (trước: miễn nhiễm Slow) |
+| Legacy of Hoghunt | +3% Critical Hit Chance (trước: +5%) |
+| Legacy of Runeseeker's Call | 65% increased hiệu ứng Rune gắn trên Wand (trước: 75%) |
+| Legacy of Kingsguard | Ngừng ra. Đồ cũ không bị ảnh hưởng |
+| Legacy of the Smiling Knight | Crit có 50% chance Aggravate Bleeding (trước: 100%). Bonded mod: 15% increased Crit Chance (trước: 20%) |
+| Legacy of Edyrn's Tusks | Bỏ 50% chance Bleeding và 50% reduced Slow Potency. Thay bằng +120–160 Physical Thorns Damage |
+| Legacy of the Blood Thorn | Adds 10–17 Physical Damage (trước: 4–8), không còn gây Bleeding khi Hit. Bonded mod: +5% Thorns Crit Chance (trước: 10% increased Bleeding Magnitude) |
+| Legacy of the Powerful Foe | Đổi tên thành Legacy of the Runefather's Eye |
+| Legacy of the Bloom of Malice | Bonded mod: +10 Strength (trước: Attack có 20% chance gây Bleeding) |
 
-- Rune of Acrobatics renamed Rune of Liberation. Grants +1 Charm Slot when socketed into a weapon.
-- Omen of Sinistral Crystallisation and Omen of Dextral Crystallisation descriptions now clarify that they also apply to Alloys.
+- Acrobatics Rune đổi tên thành Liberation Rune. Gắn vào vũ khí cho +1 Charm Slot.
+- Mô tả Omen of Sinistral Crystallisation và Omen of Dextral Crystallisation giờ ghi rõ cũng áp dụng cho Alloy (chỉ đổi chữ).
 
-### Standard Rune changes
+### Rune thường
 
-| Rune and equipment | Previous | New |
+| Rune và vị trí gắn | Cũ | Mới |
 | --- | --- | --- |
-| Body Rune – Martial Weapons | 3/4/5/6% Physical Life Leech | 5/6/7/8% |
-| Body Rune – Wands/Staves | +30/40/50/60 ES | +30/45/60/75 |
-| Body Rune – Armour | +30/45/60/75 Life | +30/60/75/90 |
-| Desert Rune – Wands/Staves | 6/8/10/12% Extra Fire | 12/14/16/18% |
-| Glacial Rune – Wands/Staves | 6/8/10/12% Extra Cold | 12/14/16/18% |
-| Iron Rune – Wands/Staves | 20/25/30/35% Spell Damage | 25/40/50/60% |
-| Mind Rune – Martial Weapons | 2/3/4/5% Physical Mana Leech | 5/6/7/8% |
-| Stone Rune – Armour | +50/75/100/125 Stun Threshold | +50/80/110/140 Stun and Ailment Threshold |
-| Storm Rune – Wands/Staves | 6/8/10/12% Extra Lightning | 12/14/16/18% |
-| Sky Rune – Wands/Staves | 5% as each Extra Element | 7% |
+| Body Rune – Martial Weapon | Leech 3/4/5/6% Physical thành Life | 5/6/7/8% |
+| Body Rune – Wand/Staff | +30/40/50/60 Maximum ES | +30/45/60/75 |
+| Body Rune – Armour | +30/45/60/75 Maximum Life | +30/60/75/90 |
+| Desert Rune – Wand/Staff | 6/8/10/12% as Extra Fire | 12/14/16/18% |
+| Glacial Rune – Wand/Staff | 6/8/10/12% as Extra Cold | 12/14/16/18% |
+| Iron Rune – Wand/Staff | 20/25/30/35% increased Spell Damage | 25/40/50/60% |
+| Mind Rune – Martial Weapon | Leech 2/3/4/5% Physical thành Mana | 5/6/7/8% |
+| Stone Rune – Armour | +50/75/100/125 Stun Threshold | +50/80/110/140 Stun và Ailment Threshold |
+| Tempest Rune – Wand/Staff | 6/8/10/12% as Extra Lightning | 12/14/16/18% |
+| Saqawal's Rune of the Sky – Wand/Staff | 5% as Extra mỗi Element | 7% |
 
-- Iron Rune's Bonded modifier on Wands and Staves now grants 15% increased Immobilisation Buildup instead of Armour Break on Spell Critical Hits.
-- Illusion Rune is no longer obtainable.
-- Fox Idol no longer provides its own Bonded modifier when socketed into Body Armour.
+- Bonded mod của Iron Rune trên Wand/Staff giờ cho 15% increased Immobilisation buildup (trước: Break Armour bằng 12% Physical Damage khi Spell Crit).
+- Illusion Rune không còn kiếm được.
+- Fox Idol gắn vào Body Armour không còn cho hiệu ứng Bonded mod của chính nó.
 
-### Shield changes
-Shields are now divided into three item classes: Tower Shields, Crest Shields, Round Shields. All three classes, together with Bucklers, continue to count as Shields. Existing items have been updated to their corresponding classes.
+### Shield
+- Shield chia thành 3 item class: **Tower Shield**, **Crest Shield** và **Round Shield**. Cả ba và Buckler vẫn được tính là Shield. Đồ cũ được chuyển sang class mới tương ứng.
+- **Round Shield giờ cho Parry** (trước: Raise Shield).
 
-**Round Shields now grant Parry instead of Raise Shield.**
+### Cân bằng vũ khí
+Attack Speed, Crit Chance và base damage của nhiều Martial Weapon được chỉnh. Dưới đây là thay đổi Attack Speed và Crit. Thay đổi base damage quá nhiều nên không liệt kê, nhưng mọi vũ khí bị chỉnh Attack Speed đều được chỉnh cả base damage.
 
-### Weapon balance changes
-Many Martial Weapons have received changes to Attack Speed, Critical Hit Chance and Base Damage. The Base Damage changes are too extensive to list individually. Every weapon with an Attack Speed adjustment has also received a Base Damage adjustment.
+- Vũ khí martial 2 tay giờ gây khoảng **1.3 lần** damage vũ khí 1 tay (trước: khoảng 1.4 lần). Ảnh hưởng Quarterstaff, Mace 2 tay và Crossbow.
+- Mod explicit Added Physical và Elemental Damage trên vũ khí 2 tay cũng giảm khoảng 9%.
 
-- Two-Handed Martial Weapons now deal approximately 1.3 times the damage of One-Handed Martial Weapons, previously 1.4 times.
-- This affects Quarterstaves, Two-Handed Maces and Crossbows.
-- Explicit Added Physical and Elemental Damage modifiers on Two-Handed Weapons have been reduced by approximately 9%.
+#### Spear
 
-#### Spears
-
-| Base type | Previous APS | New APS |
+| Base | APS cũ | APS mới |
 | --- | --- | --- |
-| Winged, Runic Winged, Soaring | 1.70 | 1.60 |
-| Battleworn, Runic Battleworn, Swift, Flying, Cross | 1.60 | 1.55 |
-| Hailrake, A'koya | 1.60 | 1.55 |
+| Winged, Runic Winged, Soaring Spear | 1.7 | 1.6 |
+| War, Runic War, Swift, Flying, Cross Spear | 1.6 | 1.55 |
+| Helix, Akoyan Spear | 1.6 | 1.55 |
 
-Hailrake and A'koya Spears also have their base Critical Hit Chance increased from 7% to 7.5%.
+Helix và Akoyan Spear còn tăng base Crit Chance từ 7% lên 7.5%.
 
-#### One-Handed Maces
+#### Mace 1 tay
 
-| Base group | Previous APS | New APS |
+| Base | APS cũ | APS mới |
 | --- | --- | --- |
-| Construction, Constructed, Reinforced | 1.40 | 1.30 |
-| Plate, Marching, Runemaster Marching, Crowned | 1.40 | 1.35 |
-| Morning Star, Runic Morning Star | 1.45 | 1.35 |
-| War Pick and related bases | 1.45 | 1.40 |
-| Forged, Spiked, Bandit's, Jade, Heated, Molten, Raider's, A'koya | 1.45 | 1.40 |
-| Runic Spiked Club | 1.50 | 1.40 |
-| Slender, Runic Slender, Radiant, Studded | 1.55 | 1.45 |
+| Smithing, Construct, Fortified Hammer | 1.4 | 1.3 |
+| Plated, Marching, Runesmith's Marching, Crown Mace | 1.4 | 1.35 |
+| Meteor, Runic Meteor Hammer | 1.45 | 1.35 |
+| Warpick, Advanced Warpick, Strife Pick | 1.45 | 1.4 |
+| Smithing Hammer, Spiked Club, Brigand Mace, Jade Club, Calescent Hammer, Molten Hammer, Marauding Mace, Akoyan Club | 1.45 | 1.4 |
+| Advanced Spiked Club | 1.5 | 1.4 |
+| Slim, Advanced Slim, Flared, Flanged Mace | 1.55 | 1.45 |
 
-#### Two-Handed Maces
+#### Mace 2 tay
 
-| Base group | Previous APS | New APS |
+| Base | APS cũ | APS mới |
 | --- | --- | --- |
-| Logging Greatclub variants | 1.10 | 1.20 |
-| Studded Greatclub variants | 1.10 | 1.15 |
-| Forge, Runic Forge, Forged, Anvil | 1.05 | 1.10 |
-| Oak, Runic Oak, Runemaster Oak, Ironwood | 1.00 | 1.05 |
-| Colossal Greatmace | 1.10 | 1.00 |
+| Felled Greatclub (thường, Advanced, Expert) | 1.1 | 1.2 |
+| Studded Greatclub (thường, Advanced, Expert) | 1.1 | 1.15 |
+| Forge Maul, Advanced Forge Maul, Forged Maul, Anvil Maul | 1.05 | 1.1 |
+| Oak Greathammer (thường, Advanced, Expert), Ironwood Greathammer | 1.0 | 1.05 |
+| Massive Greathammer | 1.1 | 1.0 |
 
-#### Quarterstaves
+#### Quarterstaff
 
-| Base group | Previous APS | New APS |
+| Base | APS cũ | APS mới | Ghi chú |
+| --- | --- | --- | --- |
+| Hefty, Skullcrusher | 1.3 | 1.25 | |
+| Barrier, Guardian, Aegis | 1.4 | 1.3 | |
+| Barbarous | 1.4 | 1.3 | Crit 12% → 13% |
+| Long, Bolting, Steelpoint, Slicing, Arc, Bladed, Striking, Razor, Advanced Long | 1.4 | 1.35 | |
+| Crescent, Graceful, Waxed, Lunar, Dreaming, Advanced Crescent | 1.5 | 1.4 | |
+| Sinister | 1.4 | 1.3 | Crit 12% → 13% |
+| Gothic | 1.4 | 1.3 | Crit 12% → 13% |
+| Advanced Gothic | — | — | Crit 12% → 13% |
+| Expert Gothic | 1.4 | 1.5 | Crit 12% → 13% |
+
+#### Implicit Crossbow
+Các thay đổi implicit không áp dụng cho đồ cũ.
+- Dyad, Gemini và Twin Spirit Crossbow: Rain skill bắn thêm 1 Projectile (trước: nạp thêm 1 bolt).
+- Construct, Bleak và Desolate Crossbow: thêm implicit nạp thêm 1 bolt.
+- Piercing và Elegant Crossbow: bolt Pierce thêm 1 mục tiêu (trước: 20–30% chance Pierce).
+- Blackfire Crossbow: implicit 30–40% increased Ignite Magnitude, vũ khí gây 6–36 Fire Damage.
+- Trarthan Cannon: thêm implicit 15–25% increased Cooldown Recovery Rate cho Grenade.
+
+#### Chỉ số Crossbow
+
+| Crossbow | APS | Khác |
 | --- | --- | --- |
-| Heavy, Skullcrusher | 1.30 | 1.25 |
-| Protective, Guardian, Aegis | 1.40 | 1.30 |
-| Barbarian | 1.40 | 1.30 |
-| Long, Thunder, Steel, Edged and related bases | 1.40 | 1.35 |
-| Crescent, Elegant, Waxed, Moonlight, Dream, Runic Crescent | 1.50 | 1.40 |
-| Wicked | 1.40 | 1.30 |
-| Gothic | 1.40 | 1.30 |
-| Runemaster Gothic | 1.40 | 1.50 |
-
-Barbarian, Wicked, Gothic, Runic Gothic and Runemaster Gothic Quarterstaves now have 13% base Critical Hit Chance, previously 12%.
-
-#### Crossbow implicit modifiers
-- Dual, Twin and Twin-Spirit Crossbows now grant one additional Projectile to Rain Skills instead of loading an additional Bolt.
-- Constructed, Bone and Desolate Crossbows now load one additional Bolt.
-- Piercing and Elegant Crossbows now Pierce one additional target instead of having 20–30% Pierce Chance.
-- Darkflame Crossbows now grant 30–40% increased Ignite Magnitude and deal 6–36 Fire Damage.
-- The Trellisan Cannon now additionally grants 15–25% increased Grenade Skill Cooldown Recovery Rate.
-
-Existing items are unaffected by these implicit changes.
-
-#### Crossbow base statistics
-
-| Crossbow | APS change | Other changes |
-| --- | --- | --- |
-| Alloy | 1.70 → 1.65 | |
-| Darkflame | 1.60 → 1.50 | |
-| Bone | 1.60 → 1.55 | Reload 0.8 → 1s |
+| Alloy | 1.7 → 1.65 | |
+| Blackfire | 1.6 → 1.5 | |
+| Bleak | 1.6 → 1.55 | Reload 0.8 → 1 giây |
 | Bombard | 1.65 → 1.55 | |
-| Roaring | 1.65 → 1.55 | |
-| Constructed | 1.60 → 1.55 | |
-| Dual | 1.60 → 1.55 | Reload 1.1 → 0.8s |
-| Desolate | 1.60 → 1.55 | Reload 0.8 → 1s |
-| Elegant | 1.65 → 1.55 | Critical Chance 5% → 8.5% |
-| Ornate | Unchanged | Reload 0.8 → 0.6s |
-| Twin-Spirit | 1.60 → 1.55 | Reload 0.8 → 1.1s |
-| Painted | Unchanged | Reload 0.8 → 0.6s |
-| Piercing | 1.65 → 1.55 | Critical Chance 5% → 8.5% |
-| Reinforced | 1.55 → 1.45 | |
-| Runic Bombard | 1.65 → 1.60 | Reload 0.6 → 0.65s |
-| Runic Dual | 1.60 → 1.55 | Reload 1.1 → 0.8s |
-| Runic Sturdy | Unchanged | Critical Chance 7% → 5% |
-| Runemaster Dual | 1.60 → 1.55 | Reload 0.75 → 0.5s, Crit 7% → 10% |
+| Thundering | 1.65 → 1.55 | |
+| Construct | 1.6 → 1.55 | |
+| Dyad | 1.6 → 1.55 | Reload 1.1 → 0.8 giây |
+| Desolate | 1.6 → 1.55 | Reload 0.8 → 1 giây |
+| Elegant | 1.65 → 1.55 | Crit 5% → 8.5% |
+| Engraved | — | Reload 0.8 → 0.6 giây |
+| Twin Spirit | 1.6 → 1.55 | Reload 0.8 → 1.1 giây |
+| Painted | — | Reload 0.8 → 0.6 giây |
+| Piercing | 1.65 → 1.55 | Crit 5% → 8.5% |
+| Fortified | 1.55 → 1.45 | |
+| Advanced Bombard | 1.65 → 1.6 | Reload 0.6 → 0.65 giây |
+| Advanced Dyad | 1.6 → 1.55 | Reload 1.1 → 0.8 giây |
+| Advanced Sturdy | — | Crit 7% → 5% |
+| Expert Dyad | 1.6 → 1.55 | Reload 0.75 → 0.5 giây, Crit 7% → 10% |
 | Siege | 1.65 → 1.55 | |
 | Stout | 1.55 → 1.45 | |
 | Sturdy | 1.55 → 1.45 | |
-| Twin | 1.60 → 1.55 | Reload 1.1 → 0.8s |
-| Lacquered | Unchanged | Reload 0.8 → 0.6s |
+| Gemini | 1.6 → 1.55 | Reload 1.1 → 0.8 giây |
+| Varnished | — | Reload 0.8 → 0.6 giây |
 
-### Base item level requirements
-- Taut Crossbow level requirement 4 → 5.
-- Overlord Armour, Raven Cloak and Arcane Raiment 68 → 67.
-- Blacksteel Tower Shield, Death Mask, Dueling Wand, Ornate Bracers, Opulent Vest, Colossal Greatmace, Calamity Robe, Heavy Bow, Spiral Spear, Heroic Armour, Warlock Crown, Ornate Gauntlets, Ceremonial Robe, Calamity Club, Utility Wraps and Dragon Quarterstaff 65 → 61.
-- Sacred Staff 56 → 58.
-- Cursed Hammer 55 → 57.
-- Paralysing Staff 52 → 54.
-- Layered Round Shield and Lightning Fang Talisman 46 → 45.
+### Level yêu cầu của base
+- Tense Crossbow: 4 → 5.
+- Warlord Plate, Raven Mantle, Arcane Garb: 68 → 67.
+- 65 → 61: Blacksteel Tower Shield, Reaper's Visage, Dueling Wand, Engraved Bracers, Garish Vest, Massive Greathammer, Doom Garb, Heavy Bow, Spiral Spear, Valiant Armour, Warlock Crown, Opulent Gauntlets, Ceremonial Robe, Calamity Club, Utility Wraps, Wyrm Quarterstaff.
+- Sacred Staff: 56 → 58.
+- Execrator Hammer: 55 → 57.
+- Paralysing Staff: 52 → 54.
+- Layered Buckler, Voltaic Talisman: 46 → 45.
 
-### New weapon modifiers and implicits
-- Added 18 new weapon suffixes.
-- Spiked Clubs and Runic Spiked Clubs gain 25% increased Melee Strike Range.
-- Plate, Marching, Runemaster Marching and Crowned Maces gain a 20–25% chance for Empowered Slams to create Aftershocks.
-- Bandit's Hammer now breaks 15–25 Armour on Hit.
-- Raider's Hammer now breaks 150–250 Armour on Hit.
-- Morning Stars have a 15–20% chance to apply Armour Shred when hitting Fully Armour Broken enemies.
-- Construction and Reinforced Hammers grant Slams a 25% chance to create Jagged Ground, previously 40% Chance to Daze on Hit.
-- Jade and A'koya Clubs generate one Glory on Kill, previously Hits cannot be Evaded.
+### Mod và implicit vũ khí mới
+Các implicit mới không áp dụng cho đồ cũ.
+- Thêm 18 suffix mới roll được trên vũ khí.
+- Spiked Club, Advanced Spiked Club: 25% increased Melee Strike Range với vũ khí này.
+- Plated Mace, Marching Mace, Expert Marching Mace, Crown Mace: Empowered Slam có 20–25% chance gây Aftershock.
+- Brigand Mace: Hit Break 15–25 Armour.
+- Marauding Mace: Hit Break 150–250 Armour.
+- Morning Star: 15–20% chance gây Sundered Armour khi Hit quái đã Fully Broken Armour.
+- Construct Hammer, Fortified Hammer: Slam có 25% chance tạo Jagged Ground (trước: 40% chance Daze khi Hit).
+- Jade Club, Akoyan Club: nhận 1 Glory khi giết quái (trước: Always Hits).
 
-Existing versions are unaffected.
+### Mod Crit
+- Mod Crit Chance trên Martial Weapon giờ là **local increased Crit Chance** của vũ khí. Tier 1 là 57–66% increased (trước: +4.41–5% Crit Chance). Các tier thấp chỉnh theo. Đồ cũ không bị ảnh hưởng.
+- Mod "of Unmaking" giờ cho 35–40% increased Crit Chance (trước: 35–38%). Đồ cũ dùng Divine Orb để roll giá trị mới.
+- Mod Crit Damage Bonus không còn roll trên Gloves.
+- Mod Crit Chance giờ roll được trên Gloves.
 
-### Critical Hit modifier changes
-**Critical Hit modifiers on Martial Weapons are now local percentage increases.**
-- Tier 1 now grants 57–66% increased local Critical Hit Chance.
-- Previously granted +4.41–5% Critical Hit Chance.
-- Lower-tier modifiers have been adjusted accordingly.
-- Existing items are unaffected.
-- The Deconstruction modifier now grants 35–40% increased Critical Hit Chance, previously 35–38%.
-- Critical Damage Bonus modifiers can no longer appear on Gloves.
-- Critical Hit Chance modifiers can now appear on Gloves.
+### Armour
+- Mod Maximum Life tier 1 trên Body Armour: +225–250 (trước: +200–214). Các tier thấp chỉnh theo.
 
-### Armour changes
-- Tier 1 Maximum Life on Body Armour increased from +200–214 to +225–250.
-- Lower tiers adjusted accordingly.
+### Jewel
+- Thêm 16 mod Jewel mới liên quan tới Duelist, Shadow và Warrior.
+- Thêm 14 mod Time-Lost Jewel mới liên quan tới Duelist, Shadow và Warrior.
+- **Mọi Jewel ảnh hưởng passive trong bán kính đều bị giảm 30% bán kính**, áp dụng cả Unique và đồ cũ.
+- Against the Darkness: Keystone trong bán kính cho thêm +6–8 Spirit (trước: +8–12).
+- Mod Crit Chance không còn xuất hiện trên Jewel.
+- Mod chance gây Bleeding khi Hit không còn xuất hiện trên Jewel, Radius Jewel, kết quả Corrupt của Mace và kết quả Desecrate.
+- Mod chance Blind, Daze hoặc gây Incision khi Hit không còn xuất hiện trên Jewel.
+- Mod Attack Speed trên Jewel giờ áp dụng cho mọi loại vũ khí. Mod Attack Speed riêng cho từng loại vũ khí không còn xuất hiện.
 
-### Jewel changes
-- Added 16 Jewel modifiers related to Duelist, Shadow and Warrior.
-- Added 14 corresponding Time-Lost Jewel modifiers.
-- **All Jewels affecting Passives within a Radius have their Radius reduced by 30%.**
-- This affects Unique and existing Jewels.
-- Against the Darkness now grants +6–8 Spirit to affected Notables, previously +8–12.
+### Liquid Emotion
+- Concentrated Liquid Despair (và bản Ancient) dùng lên Emerald: increased Ailment Magnitude (trước: Attack Crit Chance).
+- Concentrated Liquid Despair (và bản Ancient) dùng lên Sapphire: increased Skill Effect Duration (trước: Spell Crit Chance).
+- Concentrated Liquid Fear (và bản Ancient): Crit Damage Bonus trên mọi Jewel (trước: Warcry Speed, Attack Crit Damage hoặc Spell Crit Damage).
+- Ancient Potent Liquid Sorrow dùng lên Time-Lost Jewel: nâng bán kính lên Large nhưng Small Passive trong bán kính có 25% reduced effect (trước: không giảm).
+- +1 Prefix và +1 Suffix mà Potent Liquid Contempt và Ancient Liquid Contempt cho Jewel giờ được tính là mod Fractured.
 
-### Liquid Emotion crafting
-- Concentrated Liquid Despair on Emeralds now grants increased Ailment Magnitude instead of Attack Critical Hit Chance.
-- Concentrated Liquid Despair on Sapphires now grants increased Skill Effect Duration instead of Spell Critical Hit Chance.
-- Ancient variants receive the same changes.
-- Concentrated Liquid Fear and its Ancient variant now grant Critical Damage on all Jewels instead of Warcry Speed, Attack Critical Damage or Spell Critical Damage.
-- Ancient Potent Liquid Sorrow upgrades Time-Lost Jewel Radius to Large but reduces the Effect of Small Passives in Radius by 25%.
-- Additional Prefix and Suffix limits granted by Potent Liquid Disdain and Ancient Liquid Disdain are now treated as Fractured Modifiers.
+### Time-Lost Jewel
 
-### Time-Lost Jewels
-
-| Modifier | Previous | New |
+| Mod | Cũ | Mới |
 | --- | --- | --- |
-| Crossbow Attack Damage | 2–3% | 1–2% |
-| Bow Attack Damage | 2–3% | 1–2% |
-| Maximum Life Regenerated per second from Notables | 0.03–0.07% | 0.1–0.15% |
+| "Loosed": Crossbow Attack Damage | 2–3% | 1–2% |
+| "Gouging": Bow Attack Damage | 2–3% | 1–2% |
+| Keystone trong bán kính cho Regen % Maximum Life mỗi giây | 0.03–0.07% | 0.1–0.15% |
 
-### Removed and changed Jewel modifiers
-- Chance to Bleed no longer appears on Jewels, Radius Jewels, Mace Corruptions or Desecration outcomes.
-- Chance to Blind, Daze or inflict Incision no longer appears on Jewels.
-- Jewel Attack Speed modifiers now apply to all weapon types.
-- Weapon-specific Attack Speed modifiers no longer appear.
-- **Critical Hit Chance modifiers can no longer appear on Jewels.**
+### Mod trang bị khác
+- Prefix Desecrated trên Wand "27–38% increased Bleeding Magnitude" đổi thành "74–89% increased Damage over Time".
+- Serrated Quiver: implicit 15–20% chance Maim khi Attack Hit (trước: 20–30% chance gây Bleeding). Đồ cũ không bị ảnh hưởng.
+- Mod Desecrated cho chance gây Incision khi Attack Hit không còn xuất hiện.
+- Implicit Belt: +1–2 Charm Slot (trước: +1–3).
+- Mod "of Amanamu" trên Gloves (chance Daze khi Hit) không còn xuất hiện.
+- Mourning, Portent, Vacant và Corona Amulet tạo ra từ Genesis Tree không còn luôn là Normal.
+- Mod vừa crafted vừa Fractured giờ dễ phân biệt hơn về mặt hiển thị.
 
-### Other equipment modifier changes
-- Wand Desecrated prefix granting 27–38% increased Bleeding Magnitude replaced with 74–89% increased Damage over Time.
-- Serrated Quivers now grant 15–20% Chance to Maim on Attack Hit instead of 20–30% Chance to Bleed.
-- Desecrated Chance to inflict Incision on Attack Hit can no longer roll.
-- Belt implicit Charm Slots reduced from +1–3 to +1–2.
+### Mod tier 1
 
-### Tier 1 modifier adjustments
-
-| Modifier | Previous | New |
+| Mod | Cũ | Mới |
 | --- | --- | --- |
-| Spell Damage on Amulets | 27–30% | 39–45% |
-| Fire Damage on Rings | 27–30% | 35–40% |
-| Cold Damage on Rings | 27–30% | 35–40% |
-| Lightning Damage on Rings | 27–30% | 35–40% |
-| Chaos Damage on Rings | 27–30% | 35–40% |
-| Cast Speed on Jewellery | 25–28% | 21–24% |
-| Cast Speed on Wands and Foci | 33–35% | 28–30% |
-| Cast Speed on Staves | 50–52% | 43–48% |
-| Projectile Speed on Quivers | 42–46% | 36–40% |
-| Bow Skill Damage on Quivers | 51–58% | 41–45% |
+| Spell Damage trên Amulet | 27–30% | 39–45% |
+| Fire Damage trên Ring | 27–30% | 35–40% |
+| Cold Damage trên Ring | 27–30% | 35–40% |
+| Lightning Damage trên Ring | 27–30% | 35–40% |
+| Chaos Damage trên Ring | 27–30% | 35–40% |
+| Cast Speed trên trang sức | 25–28% | 21–24% |
+| Cast Speed trên Wand và Focus | 33–35% | 28–30% |
+| Cast Speed trên Staff | 50–52% | 43–48% |
+| Projectile Speed trên Quiver | 42–46% | 36–40% |
+| Bow Skill Damage trên Quiver | 51–58% | 41–45% |
 
-Lower-tier modifiers have been adjusted accordingly.
+Các tier thấp chỉnh theo.
 
-### Quivers
-- Removed the Cremating Added Fire Damage modifier.
-- Removed the Entombing Added Cold Damage modifier.
-- Removed the Electrocuting Added Lightning Damage modifier.
-- Poison Quiver implicit now grants 15–25% increased Poison Magnitude instead of 20–30% Chance to Poison on Attack Hit.
+### Quiver
+- Mod Cremating (Added Fire cho Attack), Entombing (Added Cold) và Electrocuting (Added Lightning) không còn xuất hiện trên Quiver.
+- Toxic Quiver: implicit 15–25% increased Poison Magnitude (trước: 20–30% chance Poison khi Attack Hit).
 
-### Other
-- Amanamu's Chance to Daze modifier can no longer appear on Gloves.
-- Mourning, Omen, Trance and Corona Amulets generated through the Tree of Origin are no longer always Normal Rarity.
-- Improved visual distinction for modifiers that are both Crafted and Fractured.
-
-## 14. Monster Changes
-- Base Bleeding Duration on Monsters increased from 5 to 8 seconds.
-- Players and Minions are unaffected.
-- Rattlecage, the Earthbreaker, now drops an Uncut Spirit Gem when defeated for the first time in the Trial of the Sekhemas.
-
-The following Tamed Beasts have their base Critical Hit Chance reduced from 25% to 15%, and their additional Critical Damage removed: Mighty Silverfist, Zekor, the Crusher, Four-Armed Sergeant.
-
-The Spark Skill used by certain monsters, including Empowered Zealots, can now hit airborne enemies when those monsters are summoned as Spectres.
+## 13. Thay đổi quái
+- Base duration của Bleeding trên quái giờ là 8 giây (trước: 5). Người chơi và Minion không bị ảnh hưởng.
+- Rattlecage, the Earthbreaker ở Trial of the Sekhemas giờ rơi Uncut Spirit Gem ở lần hạ đầu tiên.
+- Các Beast thuần hoá sau giờ có 15% base Crit Chance (trước: 25%) và mất Crit Damage Bonus cộng thêm: **Mighty Silverfist**, **Zekoa, the Headcrusher**, **Quadrilla Sergeant**.
+- Skill Spark mà một số quái dùng (như Powered Zealot), khi được summon làm Spectre, giờ đánh trúng được quái bay.
