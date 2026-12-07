@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PoE2 1.0 – Patch Notes &amp; Nhận định</title>
+<script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
+<style>
+  :root { --bg:#14110f; --panel:#1d1915; --text:#e8e1d6; --muted:#a39a8c; --accent:#c8a165; --line:#3a3229; --buff:#5fc27e; --nerf:#e06a5f; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:15px/1.55 -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+  header { position:sticky; top:0; z-index:10; background:#0e0c0a; border-bottom:1px solid var(--line); }
+  .bar { max-width:1200px; margin:0 auto; padding:12px 20px 0; }
+  h1.title { margin:0 0 4px; font-size:20px; color:var(--accent); }
+  .warn { font-size:12.5px; color:var(--muted); margin-bottom:10px; }
+  .tabs { display:flex; gap:4px; }
+  .tab { background:none; border:1px solid var(--line); border-bottom:none; color:var(--muted); padding:8px 18px; font-size:14px; cursor:pointer; border-radius:6px 6px 0 0; }
+  .tab.active { background:var(--panel); color:var(--accent); font-weight:600; }
+  main { max-width:1200px; margin:0 auto; padding:20px; }
+  .pane { display:none; } .pane.active { display:grid; grid-template-columns: 240px 1fr; gap:24px; }
+  #analysis.pane.active { display:block; max-width:900px; }
+  nav.toc { position:sticky; top:130px; align-self:start; max-height:calc(100vh - 150px); overflow:auto; font-size:13px; border-right:1px solid var(--line); padding-right:10px; }
+  nav.toc a { display:block; color:var(--muted); text-decoration:none; padding:2px 0; }
+  nav.toc a.h2 { color:var(--accent); font-weight:600; margin-top:10px; }
+  nav.toc a.h3 { padding-left:10px; }
+  nav.toc a:hover { color:var(--text); }
+  .search { width:100%; padding:9px 12px; margin-bottom:16px; background:var(--panel); border:1px solid var(--line); color:var(--text); border-radius:6px; font-size:14px; }
+  h2 { color:var(--accent); border-bottom:2px solid var(--line); padding-bottom:4px; margin-top:32px; }
+  h3 { color:#d9c3a0; margin-top:24px; }
+  h4 { margin:18px 0 4px; color:#f0e6d6; }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:4px 14px 10px; margin:10px 0; }
+  table { border-collapse:collapse; width:100%; margin:8px 0; font-size:13.5px; }
+  th, td { border:1px solid var(--line); padding:5px 8px; text-align:left; vertical-align:top; }
+  th { background:#2a241e; color:var(--accent); }
+  tr:nth-child(even) td { background:#1a1613; }
+  ul { padding-left:20px; margin:4px 0; }
+  blockquote { margin:10px 0; padding:8px 14px; border-left:4px solid var(--accent); background:#221c16; color:var(--muted); }
+  .buff { color:var(--buff); font-weight:600; } .nerf { color:var(--nerf); font-weight:600; }
+  .hidden { display:none !important; }
+  footer { max-width:1200px; margin:30px auto; padding:0 20px; color:var(--muted); font-size:12px; }
+  a { color:var(--accent); }
+  @media (max-width: 800px) { .pane.active { display:block; } nav.toc { display:none; } }
+</style>
+</head>
+<body>
+<header><div class="bar">
+  <h1 class="title">Path of Exile 2 – 1.0 Patch Notes</h1>
+  <div class="warn">Bản dịch không chính thức từ patch notes tiếng Trung (r/PathOfExile2, 07/12/2026). Tên gem có thể dịch sai, số liệu có thể đổi khi GGG ra bản chính thức. Ra mắt: 11/12/2026.</div>
+  <div class="tabs">
+    <button class="tab active" data-tab="data">Data change</button>
+    <button class="tab" data-tab="analysis">Nhận định</button>
+  </div>
+</div></header>
+
+<main>
+  <section id="data" class="pane active">
+    <nav class="toc" id="toc"></nav>
+    <div>
+      <input class="search" id="search" placeholder="Lọc theo tên skill, support, unique, item… (vd: Twister, Muster, Headhunter)">
+      <div id="data-content"></div>
+    </div>
+  </section>
+  <section id="analysis" class="pane"><div id="analysis-content"></div></section>
+</main>
+
+<footer>Nguồn: r/PathOfExile2 – "Patch Notes 1.0 in English | From Chinese Translation" (phần 2/3, 3/3) và poe.ninja (Forbidden Rites). Không liên kết với Grinding Gear Games.</footer>
+
+<script type="text/markdown" id="md-data">
+{{DATA}}
+</script>
+<script type="text/markdown" id="md-analysis">
+{{ANALYSIS}}
+</script>
+<script>
+  const slug = s => s.toLowerCase().replace(/[^\w]+/g, "-").replace(/^-|-$/g, "");
+  const dataEl = document.getElementById("data-content");
+  dataEl.innerHTML = marked.parse(document.getElementById("md-data").textContent);
+  document.getElementById("analysis-content").innerHTML = marked.parse(document.getElementById("md-analysis").textContent);
+
+  // Wrap each h4 and its content into a card for filtering
+  const nodes = [...dataEl.childNodes];
+  let card = null;
+  for (const n of nodes) {
+    if (n.nodeType === 1 && /^H[123]$/.test(n.tagName)) { card = null; continue; }
+    if (n.nodeType === 1 && n.tagName === "H4") {
+      card = document.createElement("div"); card.className = "card";
+      dataEl.insertBefore(card, n); card.appendChild(n); continue;
+    }
+    if (card) card.appendChild(n);
+  }
+
+  // TOC
+  const toc = document.getElementById("toc");
+  dataEl.querySelectorAll("h2, h3").forEach(h => {
+    h.id = slug(h.textContent);
+    const a = document.createElement("a");
+    a.href = "#" + h.id; a.textContent = h.textContent; a.className = h.tagName.toLowerCase();
+    toc.appendChild(a);
+  });
+
+  // Search filter
+  document.getElementById("search").addEventListener("input", e => {
+    const q = e.target.value.trim().toLowerCase();
+    dataEl.querySelectorAll(".card").forEach(c => c.classList.toggle("hidden", q && !c.textContent.toLowerCase().includes(q)));
+    dataEl.querySelectorAll(":scope > p, :scope > ul, :scope > table, :scope > h2, :scope > h3").forEach(el => el.classList.toggle("hidden", !!q && !el.textContent.toLowerCase().includes(q) && !/^H[23]$/.test(el.tagName)));
+  });
+
+  // Tabs
+  const show = t => {
+    document.querySelectorAll(".tab").forEach(b => b.classList.toggle("active", b.dataset.tab === t));
+    document.querySelectorAll(".pane").forEach(p => p.classList.toggle("active", p.id === t));
+  };
+  document.querySelectorAll(".tab").forEach(b => b.onclick = () => { show(b.dataset.tab); history.replaceState(null, "", b.dataset.tab === "analysis" ? "#nhan-dinh" : location.pathname); window.scrollTo(0, 0); });
+  if (location.hash === "#nhan-dinh") show("analysis");
+</script>
+</body>
+</html>
